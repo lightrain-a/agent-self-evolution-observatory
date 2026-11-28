@@ -34,6 +34,7 @@ PUBLIC_DIRS = (
     "figure-reference-assets",  # Author-created preview + example inputs; no copied paper figures.
     "seed-causalwm",
     "data-preparation-demo",  # Explicitly synthetic, independently rendered examples only.
+    "cann-v98",  # CANN V98 customer-review microsite: only pre-audited public HTML, clips and posters.
 )
 GENERATED_PATTERNS = ("*.js", "*.json")
 TEXT_PUBLIC_SUFFIXES = {"", ".html", ".css", ".js", ".json", ".svg", ".txt", ".tex", ".xml", ".webmanifest", ".md", ".tsv"}
@@ -477,9 +478,19 @@ def build() -> Path:
     required = required + tuple(OUTPUT / "downloads" / "advisor-20260906" / name for name in advisor_pdf_names)
     if len(advisor_pdf_names) != 9:
         raise RuntimeError(f"Advisor meeting pack must contain exactly 9 public PDFs, found {len(advisor_pdf_names)}")
+    required = required + (
+        OUTPUT / "cann-v98" / "index.html",
+        OUTPUT / "cann-v98" / "CANN_V98_52shot_silent_preview.mp4",
+        OUTPUT / "cann-v98" / "clips" / "G01-01.mp4",
+        OUTPUT / "cann-v98" / "clips" / "G17-06.mp4",
+    )
     missing = [str(path.relative_to(OUTPUT)) for path in required if not path.exists()]
     if missing:
         raise RuntimeError("Static site is missing required files: " + ", ".join(missing))
+    cann_clips = sorted((OUTPUT / "cann-v98" / "clips").glob("G*.mp4"))
+    cann_posters = sorted((OUTPUT / "cann-v98" / "posters").glob("G*.jpg"))
+    if len(cann_clips) != 52 or len(cann_posters) != 52:
+        raise RuntimeError(f"CANN V98 static review must contain 52 clips and 52 posters, found {len(cann_clips)} clips and {len(cann_posters)} posters")
 
     forbidden = (
         OUTPUT / ".env",
