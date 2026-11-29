@@ -509,6 +509,19 @@ def build() -> Path:
     if len(v99_preview) != 53 or not (OUTPUT / "cann-v99" / "preview" / "full.mp4").is_file():
         raise RuntimeError(f"CANN V99 playback compatibility assets must contain 53 preview files, found {len(v99_preview)}")
 
+    v99 = OUTPUT / "cann-v99"
+    for folder in ("low240", "low360"):
+        if len(list((v99 / folder).glob("*.mp4"))) != 53:
+            raise RuntimeError(f"CANN V99 {folder} requires 53 preview files")
+    if len(list((v99 / "thumb").glob("*.jpg"))) != 52:
+        raise RuntimeError("CANN V99 requires 52 lightweight poster images")
+    if not (v99 / "hls" / "master.m3u8").is_file() or not (v99 / "vendor" / "hls.light.min.js").is_file():
+        raise RuntimeError("CANN V99 adaptive streaming player missing")
+    for height in ("240", "360", "720"):
+        stream = v99 / "hls" / height
+        if not (stream / "init.mp4").is_file() or not (stream / "index.m3u8").is_file() or len(list(stream.glob("seg*.m4s"))) != 181:
+            raise RuntimeError(f"CANN V99 HLS {height}p stream is incomplete")
+
     forbidden = (
         OUTPUT / ".env",
         OUTPUT / "research_pipeline",
