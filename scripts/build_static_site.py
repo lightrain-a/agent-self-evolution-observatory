@@ -505,6 +505,10 @@ def build() -> Path:
     if len(v99_clips) != 52 or len(v99_posters) != 52:
         raise RuntimeError(f"CANN V99 static review must contain 52 clips and 52 posters, found {len(v99_clips)} clips and {len(v99_posters)} posters")
 
+    v99_preview = sorted((OUTPUT / "cann-v99" / "preview").glob("*.mp4"))
+    if len(v99_preview) != 53 or not (OUTPUT / "cann-v99" / "preview" / "full.mp4").is_file():
+        raise RuntimeError(f"CANN V99 playback compatibility assets must contain 53 preview files, found {len(v99_preview)}")
+
     forbidden = (
         OUTPUT / ".env",
         OUTPUT / "research_pipeline",
