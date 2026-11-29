@@ -356,11 +356,11 @@
     "group": "G06",
     "title": "韬定律的时间缩微从器件逐层展开到系统",
     "voice": "华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。",
-    "category": "官方技术图示动态镜头",
-    "note": "使用韬定律官方Figure 1原图，保留图注；画面不显示τ，旁白只读韬定律。",
+    "category": "官方图示＋定性机制动画",
+    "note": "保留官方四级图；定性时延优化机制：器件电阻与寄生电容、电路逻辑折叠与关键路径、芯片软硬芯协同、系统灵衢互联；取消虚拟缩短比例。",
     "duration_s": 11.467,
     "file": "clips/G06-03.mp4",
-    "bytes": 943301,
+    "bytes": 1086174,
     "subtitle_cues": [
       {
         "id": "G06-03-01",
@@ -383,7 +383,7 @@
         "display": "逐层缩短计算和通信所需的时间"
       }
     ],
-    "visual_version": "V101"
+    "visual_version": "V107-fact"
   },
   {
     "id": "G06-04",
@@ -458,12 +458,12 @@
     "group": "G07",
     "title": "Ascend C代码中的Sigmoid算子成为画面主角",
     "voice": "学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。",
-    "category": "真实素材＋机制动效",
-    "note": "固定代码编辑器取景，随后保留已有Sigmoid机制动画；不把代码录屏继续推近。",
+    "category": "真实代码＋数学演示",
+    "note": "保留Ascend C真实代码；Sigmoid先把x舍入至一位小数，再以同一个x计算和绘制σ(x)，输出三位小数。",
     "duration_s": 9.433,
     "file": "clips/G07-02.mp4",
-    "bytes": 1857974,
-    "visual_version": "V104",
+    "bytes": 1737281,
+    "visual_version": "V107-fact",
     "subtitle_cues": [
       {
         "id": "G07-02-01",
@@ -631,11 +631,11 @@
     "group": "G09",
     "title": "真实Kimi K3公开样例呈现950PR/950DT与MegaKDA支持关系",
     "voice": "2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。",
-    "category": "真实录屏／固定阅读",
-    "note": "移除弹窗；由README标题到硬件要求和样例配置，保留真实滚动。原录屏未单独核到MegaKDA关键词特写，后续G09-06保留已有配置解释。",
+    "category": "真实公开技术记录",
+    "note": "原Kimi K3 README和950PR/DT硬件要求保留；末段替换为公开推理指南实际MegaKDA ReplaySSM配置表。",
     "duration_s": 11.233,
     "file": "clips/G09-02.mp4",
-    "bytes": 4612671,
+    "bytes": 4144206,
     "subtitle_cues": [
       {
         "id": "G09-02-01",
@@ -653,7 +653,7 @@
         "display": "新增了对 MegaKDA 融合算子的支持"
       }
     ],
-    "visual_version": "V104"
+    "visual_version": "V107-fact"
   },
   {
     "id": "G09-03",
@@ -737,12 +737,12 @@
     "group": "G09",
     "title": "Prefill与Decode两条路径分别对应FlashKDA和MegaKDA/ReplaySSM",
     "voice": "这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。",
-    "category": "新版白红机制动效",
-    "note": "明确Prefill/FlashKDA、Decode/MegaKDA、ReplaySSM之间的配置关系。",
+    "category": "公开配置关系示意",
+    "note": "Prefill FlashKDA、Decode/Verify MegaKDA输出KDA层特征；ReplaySSM Commit仅提交已接受token对应状态，不把融合算子画成完整模型采样器。",
     "duration_s": 18.167,
     "file": "clips/G09-06.mp4",
-    "bytes": 891066,
-    "visual_version": "V101",
+    "bytes": 1215620,
+    "visual_version": "V107-fact",
     "subtitle_cues": [
       {
         "id": "G09-06-01",
@@ -1290,11 +1290,11 @@
     "group": "G15",
     "title": "从超节点到单卡都能找到公开部署指南",
     "voice": "如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。",
-    "category": "真实录屏／固定阅读",
-    "note": "按阅读顺序从部署要求跳到安装步骤，真实内容切换并停留，不用镜头前推，也不伪造浏览操作。",
+    "category": "多卡与单卡公开指南",
+    "note": "前半DeepEP多rank部署说明；后半昇腾官方单算子调用指南设备0及官方示例运行结果，标注非本地运行。",
     "duration_s": 8.067,
     "file": "clips/G15-03.mp4",
-    "bytes": 1349969,
+    "bytes": 1121452,
     "subtitle_cues": [
       {
         "id": "G15-03-01",
@@ -1307,18 +1307,18 @@
         "display": "开发者都可以在 CANN 社区找到公开的部署指南"
       }
     ],
-    "visual_version": "V104"
+    "visual_version": "V107-fact"
   },
   {
     "id": "G16-01",
     "group": "G16",
     "title": "鸿蒙设备上的QQ音乐人声与伴奏分离，BandNorm对应公开算子实践",
     "voice": "从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。",
-    "category": "真实素材＋机制动效",
-    "note": "保留既有波形机制，后接可读应用文档，去掉录屏推近。",
+    "category": "机制示意＋真实应用文档",
+    "note": "波形为应用机制示意，BandNorm属于声伴分离模型中的算子；保留原始应用文档。",
     "duration_s": 12.333,
     "file": "clips/G16-01.mp4",
-    "bytes": 3117005,
+    "bytes": 3789544,
     "subtitle_cues": [
       {
         "id": "G16-01-01",
@@ -1346,7 +1346,7 @@
         "display": "已经在社区开源"
       }
     ],
-    "visual_version": "V104"
+    "visual_version": "V107-fact"
   },
   {
     "id": "G17-01",
@@ -1440,12 +1440,12 @@
     "group": "G17",
     "title": "算子、模型部署与开发者社群组成开放技术链条",
     "voice": "CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。",
-    "category": "新版白红机制动效",
-    "note": "将前镜真实行业画面几何收拢至部署层，揭示原架构层次及开放技术链条，不把画面视为真实客户部署证明。",
+    "category": "开发部署环节＋连续转场",
+    "note": "保留V106几何接管与组装过程；将执行箭头改为开发与部署，并明确不是软件执行层级。",
     "duration_s": 10.933,
     "file": "clips/G17-04.mp4",
-    "bytes": 2354055,
-    "visual_version": "V106-transition",
+    "bytes": 2767748,
+    "visual_version": "V107-fact",
     "subtitle_cues": [
       {
         "id": "G17-04-01",
@@ -1470,11 +1470,11 @@
     "title": "更多行业参与建设底座，下一代开发者从社区走出",
     "voice": "当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。",
     "category": "真实素材＋连续空间动效",
-    "note": "从原架构部署层展开后续真实行业画面，保留V105已有行业与开发者汇聚及片尾承接。",
+    "note": "仅因G17-04末帧标签改变而同步开头32帧几何接缝；其余沿用原V106帧画面。",
     "duration_s": 13.167,
     "file": "clips/G17-05.mp4",
-    "bytes": 7550803,
-    "visual_version": "V106-transition",
+    "bytes": 7449591,
+    "visual_version": "V107-fact",
     "subtitle_cues": [
       {
         "id": "G17-05-01",
