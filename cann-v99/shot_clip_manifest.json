@@ -5,11 +5,11 @@
     "title": "一张计算卡逐步展开为完整超节点",
     "voice": "从一张计算卡，到一整套超节点，算力不断汇聚。",
     "category": "白红品牌与硬件动效",
-    "note": "同一组机柜模块显色、聚合为品牌字形；延续算力汇聚。",
+    "note": "计算卡沿连续空间路径入柜，信号逐级扩散，相机拉远揭示完整阵列；沿用此前认可的模块聚合 CANN 字形。概念示意，不代表具体产品拓扑。",
     "duration_s": 5.5,
     "file": "clips/G01-01.mp4",
-    "bytes": 2577410,
-    "visual_version": "V101",
+    "bytes": 2631118,
+    "visual_version": "V104-opening-continuous",
     "subtitle_cues": [
       {
         "id": "G01-01-01",

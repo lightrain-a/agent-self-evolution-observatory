@@ -517,10 +517,34 @@ def build() -> Path:
         raise RuntimeError("CANN V99 requires 52 lightweight poster images")
     if not (v99 / "hls" / "master.m3u8").is_file() or not (v99 / "vendor" / "hls.light.min.js").is_file():
         raise RuntimeError("CANN V99 adaptive streaming player missing")
+    # The narration-driven revision changed the runtime from 360s to 492.53s.
+    # Derive the exact slice count from the reviewed shot timeline and verify
+    # playlist references, duration and adaptive-level alignment.
+    import math
+    review_rows = json.loads((v99 / "shot_clip_manifest.json").read_text(encoding="utf-8"))
+    if len(review_rows) != 52:
+        raise RuntimeError("CANN V99 HLS validation requires the full 52-shot timeline")
+    review_duration = sum(float(row["duration_s"]) for row in review_rows)
+    expected_slices = math.ceil(review_duration / 2)
+    reference_durations = None
     for height in ("240", "360", "720"):
         stream = v99 / "hls" / height
-        if not (stream / "init.mp4").is_file() or not (stream / "index.m3u8").is_file() or len(list(stream.glob("seg*.m4s"))) != 181:
+        playlist = stream / "index.m3u8"
+        if not (stream / "init.mp4").is_file() or not playlist.is_file():
             raise RuntimeError(f"CANN V99 HLS {height}p stream is incomplete")
+        text = playlist.read_text(encoding="utf-8")
+        pairs = re.findall(r"#EXTINF:([0-9.]+),\s*([^\n#]+)", text)
+        durations = [float(duration) for duration, _ in pairs]
+        names = [name.strip().split("?", 1)[0] for _, name in pairs]
+        actual = {file.name for file in stream.glob("seg*.m4s")}
+        if (len(pairs) != expected_slices or len(set(names)) != len(names)
+                or set(names) != actual or abs(sum(durations) - review_duration) > 0.1
+                or not all((stream / name).stat().st_size > 0 for name in names)
+                or "#EXT-X-ENDLIST" not in text):
+            raise RuntimeError(f"CANN V99 HLS {height}p stream is incomplete or inconsistent with the timeline")
+        if reference_durations is not None and any(abs(a - b) > 0.06 for a, b in zip(reference_durations, durations)):
+            raise RuntimeError(f"CANN V99 HLS {height}p segment durations are not aligned")
+        reference_durations = durations
 
     forbidden = (
         OUTPUT / ".env",
