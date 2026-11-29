@@ -93,20 +93,29 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 .cue-number{font-size:10px;font-weight:750;font-variant-numeric:tabular-nums;color:#9d0008}
 .cue-text{font-size:15px;line-height:1.65;color:#222b31;overflow-wrap:normal;word-break:normal}
 @media(max-width:680px){.subtitle-cue{grid-template-columns:19px minmax(0,1fr);column-gap:7px;padding:8px 0}.cue-text{font-size:14px}.subtitle-reading-note{font-size:11px}}
-</style></head>
+</style><style id="opening-logo-style">
+.opening-review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);margin:18px 0 24px;scroll-margin-top:18px}
+.opening-review h2{font-size:22px;margin:6px 0 8px}.opening-intro,.opening-foot{font-size:13px;line-height:1.7;color:#56616a}
+.opening-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:15px}.opening-grid article{min-width:0;border:1px solid #e0e4e7;border-radius:9px;overflow:hidden;padding:12px}
+.opening-grid h3{font-size:16px;margin:6px 0 12px}.opening-grid article p{font-size:13px;line-height:1.6;color:#56616a}
+.opening-label{font-size:11px;font-weight:700;color:#56616a}.opening-label.selected{color:#b40009}
+.opening-grid .fast-player video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#111}
+@media(max-width:700px){.opening-grid{grid-template-columns:1fr}.opening-review{padding:13px}.opening-review h2{font-size:19px}}
+</style>
+</head>
 <body><div class="wrap">
 <header class="hero">
-<div class="kicker">CANN / MOTION REVIEW / 2026.11.29</div>
+<div class="kicker">CANN / MOTION REVIEW / 片头 V101</div>
 <h1>CANN 动态分镜审阅版</h1>
-<p class="lead">52个实际视频片段，按17个内容段排列。本轮重新设计33个镜头，保留19个实拍、资料及品牌画面。旁白与158条字幕维持已确认版本。可逐镜播放，也可连续观看约6分钟的无配音预览。</p>
+<p class="lead">最新更新：片头 CANN 字样汇聚动效，两种方案可直接对照。下方保留17段、52镜的 V100 无配音画面底稿与158条字幕供查阅。V101 双轨配音工程在本地保留，尚未公开。</p>
 <div class="metrics">
 <div class="metric"><strong>17</strong><span>一级内容段</span></div>
-<div class="metric"><strong>52</strong><span>已生成视频片段</span></div>
-<div class="metric"><strong>6:01</strong><span>全部片段总时长</span></div>
+<div class="metric"><strong>52</strong><span>V100底稿镜头</span></div>
+<div class="metric"><strong>6:01</strong><span>V100底稿总时长</span></div>
 <div class="metric"><strong>77 MB</strong><span>视频文件合计</span></div>
 </div>
-<div class="hero-actions">
-<a class="primary" download="" href="CANN_V99_52shot_silent_preview.mp4?v=motion-v100-20261129">下载52镜连续预览</a>
+<div class="hero-actions"><a class="primary" href="#opening-logo-review">查看最新片头</a>
+<a class="primary" download="" href="CANN_V99_52shot_silent_preview.mp4?v=motion-v100-20261129">下载V100连续预览</a>
 <a class="secondary" download="" href="shot_clip_manifest.json?v=motion-v100-20261129">下载分镜清单</a>
 <button class="secondary" id="playAll">按顺序播放52个片段</button>
 <button class="secondary" id="pauseAll">暂停所有视频</button>
@@ -114,11 +123,12 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 </header>
 <nav><a href="#G01">G01 算力汇聚，引出问题</a><a href="#G02">G02 昇腾 950 与多卡协作</a><a href="#G03">G03 从开发者说起</a><a href="#G04">G04 CANN 是什么</a><a href="#G05">G05 算子与 CANN 的工作</a><a href="#G06">G06 灵衢与韬定律</a><a href="#G07">G07 从第一个算子开始</a><a href="#G08">G08 从学习走向挑战赛</a><a href="#G09">G09 Kimi 融合算子案例</a><a href="#G10">G10 怎样参与代码贡献</a><a href="#G11">G11 PyPTO 编译优化案例</a><a href="#G12">G12 社区里的持续协作</a><a href="#G13">G13 行业需求如何进入社区</a><a href="#G14">G14 智慧交通案例</a><a href="#G15">G15 多卡通信案例</a><a href="#G16">G16 QQ 音乐案例</a><a href="#G17">G17 总结与收尾</a></nav>
 <div class="notice"><b>审阅说明：</b>本版是无配音动态分镜，不是最终8分钟成片。挑战赛对应位置使用概念化挑战任务动效；未将普通Meetup、峰会或其他活动画面冒充真实赛事现场。所有三维机制画面均为示意，不代表未核验的硬件拓扑、客户部署或实测结果。</div><p class="network-note">默认360p流畅播放，弱网可选240p；720p及1080p用于核对文字和细节。完整预览另有HLS自动画质分片播放器。所有视频均点击后才加载；如微信内置浏览器限制播放，可点直接打开或在系统浏览器查看。</p><div class="quality-bar"><label for="qualitySelect">网页播放画质</label><select id="qualitySelect"><option selected="" value="auto">自动流畅（360p，弱网240p）</option><option value="240">极速 240p</option><option value="360">流畅 360p</option><option value="720">高清 720p</option><option value="1080">原片 1080p</option></select><span>仅影响网页播放，不改变下载的原片。</span></div><p class="subtitle-reading-note" id="subtitle-reading-note">旁白采用已确认的客户反馈最小化修订稿。52个镜头共 158 条字幕；每个编号代表一次字幕出现，不代表切镜。字幕按语义分行，普通标点不显示；具体时间点在配音后对齐。</p>
+<section class="opening-review" id="opening-logo-review"><div class="section-kicker">LATEST UPDATE / G01-01</div><h2>最新片头 · 算力汇聚成 CANN</h2><p class="opening-intro">两种实际渲染的5.5秒无声动效。方案 B 已用于本地 V101 双轨剪辑工程；旁白与正式时间轴未改变。下方6:01整片及52镜仍是 V100 画面底稿，不包含此新片头。</p><div class="opening-grid"><article><div class="opening-label selected">方案 B · 已采用</div><h3>计算模块收拢为 CANN 字样</h3><div class="fast-player" data-id="opening-assemble" data-hd="opening-v101/assemble_1080.mp4" data-low="opening-v101/assemble_360.mp4" data-ultra="opening-v101/assemble_240.mp4" data-preview="opening-v101/assemble_720.mp4" data-poster="opening-v101/assemble.jpg"><div class="play-stage"><button aria-label="播放方案B" class="play-cover" type="button"><img alt="播放方案B最终画面" src="opening-v101/assemble.jpg" decoding="async" loading="lazy"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="opening-v101/assemble_240.mp4" rel="noopener" target="_blank">240p 极速</a><a href="opening-v101/assemble_360.mp4" rel="noopener" target="_blank">360p</a><a href="opening-v101/assemble_720.mp4" rel="noopener" target="_blank">720p 高清</a><a href="opening-v101/assemble_1080.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div><p>红色模块显出字形，周围银灰模块退场，最后形成独立的 CANN。</p></article><article><div class="opening-label">方案 A · 对照</div><h3>银灰矩阵中显出红色 CANN</h3><div class="fast-player" data-id="opening-color" data-hd="opening-v101/color_1080.mp4" data-low="opening-v101/color_360.mp4" data-ultra="opening-v101/color_240.mp4" data-preview="opening-v101/color_720.mp4" data-poster="opening-v101/color.jpg"><div class="play-stage"><button aria-label="播放方案A" class="play-cover" type="button"><img alt="播放方案A最终画面" src="opening-v101/color.jpg" decoding="async" loading="lazy"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="opening-v101/color_240.mp4" rel="noopener" target="_blank">240p 极速</a><a href="opening-v101/color_360.mp4" rel="noopener" target="_blank">360p</a><a href="opening-v101/color_720.mp4" rel="noopener" target="_blank">720p 高清</a><a href="opening-v101/color_1080.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div><p>保留完整机柜模块阵列，以颜色对比呈现字样。</p></article></div><p class="opening-foot">字形由计算模块构成，属于概念动效，不是官方 Logo 图形重绘。完整配音版仍待听辨验收，此处只发布无声画面。</p></section>
 <div class="full-preview">
 <div class="section-kicker">FULL SEQUENCE / 52 SHOTS</div>
-<h2>全片连续动态预览</h2>
+<h2>V100 整片画面底稿 · 6:01（旧片头）</h2>
 <div class="fast-player" data-hd="CANN_V99_52shot_silent_preview.mp4?v=motion-v100-20261129" data-hls="hls/master.m3u8?v=motion-v100-20261129" data-id="full" data-low="low360/full.mp4?v=motion-v100-20261129" data-poster="thumb/G01-01.jpg?v=motion-v100-20261129" data-preview="preview/full.mp4?v=motion-v100-20261129" data-ultra="low240/full.mp4?v=motion-v100-20261129"><div class="play-stage"><button aria-label="播放完整预览" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="eager" src="thumb/G01-01.jpg?v=motion-v100-20261129"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><button class="stream-button" id="playAdaptive" type="button">自动画质 · HLS 分片播放</button><a href="low240/full.mp4?v=motion-v100-20261129" rel="noopener" target="_blank">240p 极速</a><a href="low360/full.mp4?v=motion-v100-20261129" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/full.mp4?v=motion-v100-20261129" rel="noopener" target="_blank">720p 高清</a><a href="CANN_V99_52shot_silent_preview.mp4?v=motion-v100-20261129" rel="noopener" target="_blank">1080p 原片</a></div></div>
-<div class="full-meta"><span>默认360p · 支持240p/720p/1080p及HLS</span><span>30fps</span><span>无配音、无背景音乐</span><span>按52镜当前顺序硬切拼接，供审阅画面与节奏</span></div>
+<div class="full-meta"><span>默认360p · 支持240p/720p/1080p及HLS</span><span>30fps</span><span>无配音、无背景音乐</span><span>按V100旧52镜顺序拼接，不含上方新片头及V101新配音</span></div>
 </div>
 <div class="toolbar">
 <input class="search" id="search" placeholder="搜索旁白、镜头标题、素材类型……" type="search"/>
@@ -139,7 +149,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="shot-body">
 <h3>一张计算卡逐步展开为完整超节点</h3>
 <div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G01-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">从一张计算卡 到一整套超节点</span></li><li class="subtitle-cue" data-cue-id="G01-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">算力不断汇聚</span></li></ol>
-<details class="shot-note"><summary>素材与画面说明</summary><p>芯片特写拉远至计算卡阵列，展示算力汇聚的尺度变化。</p></details>
+<details class="shot-note"><summary>素材与画面说明</summary><p>芯片特写拉远至计算卡阵列，展示算力汇聚的尺度变化。 此卡为 V100 旧片头。<a href="#opening-logo-review">查看最新 V101 片头方案</a>。</p></details>
 <div class="shot-actions"><a download="" href="clips/G01-01.mp4?v=motion-v100-20261129">下载1080p原片</a><button class="play-next" data-group="G01" type="button">从本段开始顺序播放</button></div>
 </div>
 </article>
