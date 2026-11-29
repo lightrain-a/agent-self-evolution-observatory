@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="CANN V99动效升级审阅版，52个实际视频片段，按17个内容段与当前旁白逐镜对应。">
+<title>CANN V99｜动效升级审阅版</title>
+<style>
+:root{--red:#C7000B;--red-dark:#A80008;--ink:#222;--body:#4D565D;--muted:#778188;--line:#E1E6E9;--paper:#F2F4F5;--white:#fff;--soft:#FFF7F7;--shadow:0 8px 24px rgba(25,32,38,.055)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 "Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif}
+a{color:var(--red-dark);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1480px;margin:0 auto;padding:24px 26px 70px}
+.hero{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-top:5px solid var(--red);border-radius:14px;padding:30px 34px;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;right:-100px;top:-160px;width:480px;height:420px;border:1px solid #efc8ca;border-radius:50%;box-shadow:0 0 0 35px #fffafa,0 0 0 70px #fffdfd;pointer-events:none}
+.kicker{font-size:11px;letter-spacing:.18em;color:var(--red);font-weight:900}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:10px 0;letter-spacing:-.03em}
+.lead{max-width:880px;color:#56616a;font-size:15px;margin:0}
+.metrics{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px;position:relative;z-index:1}
+.metric{min-width:118px;padding:10px 13px;background:#fafbfb;border:1px solid var(--line);border-radius:8px}
+.metric strong{display:block;color:var(--red);font-size:23px;line-height:1.2}.metric span{font-size:10px;color:var(--muted)}
+.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:7px;padding:9px 13px;font-size:12px;font-weight:800;border:1px solid var(--red)}
+.primary{background:var(--red);color:white}.secondary{background:white;color:var(--red-dark)}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 25px;padding:8px;background:rgba(242,244,245,.95);backdrop-filter:blur(12px);border:1px solid #dfe4e7;border-radius:9px}
+nav a{font-size:11px;font-weight:750;color:#414950;padding:7px 10px;border-radius:6px}nav a:hover{background:white;color:var(--red);text-decoration:none}
+.notice{background:#fff;border-left:3px solid var(--red);border-radius:0 8px 8px 0;padding:11px 14px;margin:13px 0 18px;font-size:11px;color:#59636a}
+.full-preview{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;box-shadow:var(--shadow);margin:18px 0 32px}
+.section-kicker{font-size:10px;letter-spacing:.14em;color:var(--red);font-weight:900}
+.full-preview h2{font-size:19px;margin:3px 0 8px}
+.full-preview video{width:100%;max-height:690px;aspect-ratio:16/9;background:#111;display:block;border-radius:7px}
+.full-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:9px;color:var(--muted);font-size:10px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:9px;padding:11px;margin:14px 0 20px;box-shadow:var(--shadow)}
+.search{flex:1;min-width:220px;border:1px solid #d6dce0;border-radius:6px;padding:9px 11px;font:inherit;font-size:12px;outline:none}
+.search:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #c7000b15}
+select{border:1px solid #d6dce0;border-radius:6px;padding:9px 10px;background:white;font:inherit;font-size:12px}
+.result{margin-left:auto;font-size:11px;color:var(--muted)}
+.group{margin:26px 0 34px;scroll-margin-top:85px}
+.group-head{display:grid;grid-template-columns:56px minmax(0,1fr) 210px;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px;box-shadow:var(--shadow)}
+.group-number{color:var(--red);font-size:18px;font-weight:900;padding-top:2px}
+.group-main h2{font-size:19px;margin:0 0 5px}.group-main p{font-size:12px;color:#58626a;margin:0;line-height:1.8}
+.group-meta{display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.group-meta b{font-size:12px;color:var(--red-dark)}.group-meta span{font-size:10px;color:var(--muted)}
+button{font:inherit;cursor:pointer}
+.play-group,.play-next{border:1px solid #e6c4c6;background:#fff7f7;color:#970008;border-radius:5px;padding:6px 8px;font-size:10px;font-weight:800}
+.shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:88px}
+.shot[hidden],.group[hidden]{display:none}
+.shot-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;background:#fcfcfc;border-bottom:1px solid #edf0f2}
+.shot-id{font-size:10px;font-weight:900;color:#970008;background:#fff1f1;border:1px solid #f0c7c9;border-radius:4px;padding:3px 7px}
+.shot-category{font-size:10px;color:#68727a}.duration{font-size:10px;color:var(--muted);margin-left:auto}
+.shot video{display:block;width:100%;aspect-ratio:16/9;background:#101214;object-fit:contain}
+.shot-body{padding:12px 14px 13px}
+.shot-body h3{font-size:14px;line-height:1.45;margin:0 0 8px}
+.voice-label{font-size:9px;font-weight:900;color:var(--red-dark);letter-spacing:.08em;margin-bottom:3px}
+.voice{font-size:12px;color:#343c42;line-height:1.85;margin:0}
+.shot-note{border-top:1px solid #edf0f2;margin-top:9px;padding-top:7px}
+.shot-note summary{cursor:pointer;font-size:10px;color:#626d74;font-weight:750}
+.shot-note p{font-size:10px;color:#68727a;line-height:1.7;margin:6px 0 0}
+.shot-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.shot-actions a{font-size:10px;color:#5d666e;border:1px solid #e1e5e8;border-radius:5px;padding:5px 8px}
+.empty{display:none;padding:24px;background:#fff;border:1px dashed #d7dde1;border-radius:9px;text-align:center;color:var(--muted)}
+footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#737d84;font-size:10px}
+@media(max-width:900px){.group-head{grid-template-columns:42px minmax(0,1fr)}.group-meta{grid-column:2;flex-direction:row;align-items:center;flex-wrap:wrap}}
+@media(max-width:680px){.wrap{padding:12px 10px 45px}.hero{padding:22px 18px}.hero:after{right:-270px}.shot-grid{grid-template-columns:1fr}.group-head{grid-template-columns:34px minmax(0,1fr);padding:13px}.group-main h2{font-size:16px}.group-meta{grid-column:2}.result{width:100%;margin-left:0}}
+@media print{body{background:white}nav,.toolbar,.hero-actions,.shot-actions,.play-group{display:none}.wrap{max-width:none;padding:0}.shot-grid{grid-template-columns:1fr}.shot{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="hero">
+ <div class="kicker">CANN / V99 / MOTION STORYBOARD</div>
+ <h1>CANN V99 动效升级审阅版</h1>
+ <p class="lead">52个实际视频片段，按17个内容段排列。30个镜头升级为新的三维场景、数学演示或真实证据与动效结合的画面，22个镜头延续已有素材。可逐镜播放，也可观看约6分钟的连续无配音预览。</p>
+ <div class="metrics">
+  <div class="metric"><strong>17</strong><span>一级内容段</span></div>
+  <div class="metric"><strong>52</strong><span>已生成视频片段</span></div>
+  <div class="metric"><strong>6:01</strong><span>全部片段总时长</span></div>
+  <div class="metric"><strong>110 MB</strong><span>视频文件合计</span></div>
+ </div>
+ <div class="hero-actions">
+  <a class="primary" href="CANN_V99_52shot_silent_preview.mp4" download>下载52镜连续预览</a>
+  <a class="secondary" href="shot_clip_manifest.json" download>下载分镜清单</a>
+  <button class="secondary" id="playAll">按顺序播放52个片段</button>
+  <button class="secondary" id="pauseAll">暂停所有视频</button>
+ </div>
+</header>
+<nav><a href="#G01">G01 算力汇聚，引出问题</a><a href="#G02">G02 昇腾 950 与多卡协作</a><a href="#G03">G03 从开发者说起</a><a href="#G04">G04 CANN 是什么</a><a href="#G05">G05 算子与 CANN 的工作</a><a href="#G06">G06 灵衢与韬定律</a><a href="#G07">G07 从第一个算子开始</a><a href="#G08">G08 从学习走向挑战赛</a><a href="#G09">G09 Kimi 融合算子案例</a><a href="#G10">G10 怎样参与代码贡献</a><a href="#G11">G11 PyPTO 编译优化案例</a><a href="#G12">G12 社区里的持续协作</a><a href="#G13">G13 行业需求如何进入社区</a><a href="#G14">G14 智慧交通案例</a><a href="#G15">G15 多卡通信案例</a><a href="#G16">G16 QQ 音乐案例</a><a href="#G17">G17 总结与收尾</a></nav>
+<div class="notice"><b>审阅说明：</b>本版是无配音动态分镜，不是最终8分钟成片。挑战赛对应位置使用概念化挑战任务动效；未将普通Meetup、峰会或其他活动画面冒充真实赛事现场。所有三维机制画面均为示意，不代表未核验的硬件拓扑、客户部署或实测结果。</div>
+<div class="full-preview">
+ <div class="section-kicker">FULL SEQUENCE / 52 SHOTS</div>
+ <h2>全片连续动态预览</h2>
+ <video controls preload="metadata" playsinline poster="posters/G01-01.jpg">
+  <source src="CANN_V99_52shot_silent_preview.mp4" type="video/mp4">
+ </video>
+ <div class="full-meta"><span>1920×1080</span><span>30fps</span><span>无配音、无背景音乐</span><span>按52镜当前顺序硬切拼接，供审阅画面与节奏</span></div>
+</div>
+<div class="toolbar">
+ <input id="search" class="search" type="search" placeholder="搜索旁白、镜头标题、素材类型……">
+ <select id="groupFilter"><option value="">全部17段</option><option value="G01">G01 · 算力汇聚，引出问题</option><option value="G02">G02 · 昇腾 950 与多卡协作</option><option value="G03">G03 · 从开发者说起</option><option value="G04">G04 · CANN 是什么</option><option value="G05">G05 · 算子与 CANN 的工作</option><option value="G06">G06 · 灵衢与韬定律</option><option value="G07">G07 · 从第一个算子开始</option><option value="G08">G08 · 从学习走向挑战赛</option><option value="G09">G09 · Kimi 融合算子案例</option><option value="G10">G10 · 怎样参与代码贡献</option><option value="G11">G11 · PyPTO 编译优化案例</option><option value="G12">G12 · 社区里的持续协作</option><option value="G13">G13 · 行业需求如何进入社区</option><option value="G14">G14 · 智慧交通案例</option><option value="G15">G15 · 多卡通信案例</option><option value="G16">G16 · QQ 音乐案例</option><option value="G17">G17 · 总结与收尾</option></select>
+ <span class="result" id="result">显示52 / 52个片段</span>
+</div>
+<div id="groups">
+    <section class="group" id="G01" data-group-section="G01">
+      <div class="group-head">
+        <div class="group-number">G01</div>
+        <div class="group-main"><h2>算力汇聚，引出问题</h2><p>从一张计算卡，到一整套超节点，算力不断汇聚。怎样让这些算力协同起来，真正服务千行百业？这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>实拍＋三维动效</span><button type="button" class="play-group" data-group="G01">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G01-01" data-group="G01" data-search="g01-01 一张计算卡逐步展开为完整超节点 从一张计算卡，到一整套超节点，算力不断汇聚。 v99白红三维动态场景 v99重新设计的动态场景：芯片微距与算力汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G01-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G01-01.jpg" data-clip="clips/G01-01.mp4">
+        <source src="clips/G01-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>一张计算卡逐步展开为完整超节点</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">从一张计算卡，到一整套超节点，算力不断汇聚。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：芯片微距与算力汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G01-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G01">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G01-02" data-group="G01" data-search="g01-02 超节点成为中心，算力向行业应用延伸 怎样让这些算力协同起来，真正服务千行百业？ v99白红三维动态场景 v99重新设计的动态场景：行业应用微缩场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G01-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G01-02.jpg" data-clip="clips/G01-02.mp4">
+        <source src="clips/G01-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>超节点成为中心，算力向行业应用延伸</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">怎样让这些算力协同起来，真正服务千行百业？</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业应用微缩场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G01-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G01">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G01-03" data-group="G01" data-search="g01-03 硬件互联与软件优化在同一画面中建立关系 这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。 真实活动实拍 上海cann开发者meetup讲者/活动现场，不作为采访证言。">
+      <div class="shot-head"><span class="shot-id">G01-03</span><span class="shot-category">真实活动实拍</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G01-03.jpg" data-clip="clips/G01-03.mp4">
+        <source src="clips/G01-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>硬件互联与软件优化在同一画面中建立关系</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>上海CANN开发者Meetup讲者/活动现场，不作为采访证言。</p></details>
+        <div class="shot-actions"><a href="clips/G01-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G01">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G02" data-group-section="G02">
+      <div class="group-head">
+        <div class="group-number">G02</div>
+        <div class="group-main"><h2>昇腾 950 与多卡协作</h2><p>比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。</p></div>
+        <div class="group-meta"><b>2个片段</b><span>实拍＋动效</span><button type="button" class="play-group" data-group="G02">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G02-01" data-group="G02" data-search="g02-01 真实昇腾950超节点满幅出现 比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。 真实设备实拍＋三维动效 先展示真实昇腾950设备短镜头，再转入通用多卡协作示意。">
+      <div class="shot-head"><span class="shot-id">G02-01</span><span class="shot-category">真实设备实拍＋三维动效</span><span class="duration">5.4s</span></div>
+      <video controls preload="none" playsinline poster="posters/G02-01.jpg" data-clip="clips/G02-01.mp4">
+        <source src="clips/G02-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>真实昇腾950超节点满幅出现</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>先展示真实昇腾950设备短镜头，再转入通用多卡协作示意。</p></details>
+        <div class="shot-actions"><a href="clips/G02-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G02">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G02-02" data-group="G02" data-search="g02-02 多张计算卡分工执行，数据沿互联路径传递 要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。 v99白红三维动态场景 v99重新设计的动态场景：加速卡与多卡互联。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G02-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G02-02.jpg" data-clip="clips/G02-02.mp4">
+        <source src="clips/G02-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>多张计算卡分工执行，数据沿互联路径传递</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：加速卡与多卡互联。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G02-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G02">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G03" data-group-section="G03">
+      <div class="group-head">
+        <div class="group-number">G03</div>
+        <div class="group-main"><h2>从开发者说起</h2><p>宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。AI下一次的革新，也许就来自此刻正在教室里写算子的某个人。</p></div>
+        <div class="group-meta"><b>2个片段</b><span>实拍</span><button type="button" class="play-group" data-group="G03">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G03-01" data-group="G03" data-search="g03-01 社区里的开发者正在把具体工作变成代码改进 宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。 真实活动实拍 2026年6月上海cann开发者meetup观众现场，不是课堂素材。">
+      <div class="shot-head"><span class="shot-id">G03-01</span><span class="shot-category">真实活动实拍</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G03-01.jpg" data-clip="clips/G03-01.mp4">
+        <source src="clips/G03-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>社区里的开发者正在把具体工作变成代码改进</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>2026年6月上海CANN开发者Meetup观众现场，不是课堂素材。</p></details>
+        <div class="shot-actions"><a href="clips/G03-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G03">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G03-02" data-group="G03" data-search="g03-02 把下一次ai革新落到一位正在学习的开发者 ai下一次的革新，也许就来自此刻正在教室里写算子的某个人。 真实课堂照片动态镜头 2026年10月福州大学cann启航营照片；以缓慢镜头运动处理，不冒充视频实拍。">
+      <div class="shot-head"><span class="shot-id">G03-02</span><span class="shot-category">真实课堂照片动态镜头</span><span class="duration">5.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G03-02.jpg" data-clip="clips/G03-02.mp4">
+        <source src="clips/G03-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>把下一次AI革新落到一位正在学习的开发者</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">AI下一次的革新，也许就来自此刻正在教室里写算子的某个人。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>2026年10月福州大学CANN启航营照片；以缓慢镜头运动处理，不冒充视频实拍。</p></details>
+        <div class="shot-actions"><a href="clips/G03-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G03">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G04" data-group-section="G04">
+      <div class="group-head">
+        <div class="group-number">G04</div>
+        <div class="group-main"><h2>CANN 是什么</h2><p>CANN 是华为面向 AI 计算推出的异构计算架构，从教室里写下的一个算子，到用 PyTorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。</p></div>
+        <div class="group-meta"><b>1个片段</b><span>动效</span><button type="button" class="play-group" data-group="G04">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G04-01" data-group="G04" data-search="g04-01 cann位于开发框架与昇腾处理器之间 cann 是华为面向 ai 计算推出的异构计算架构，从教室里写下的一个算子，到用 pytorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。 v99白红三维动态场景 v99重新设计的动态场景：cann分层软件架构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G04-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G04-01.jpg" data-clip="clips/G04-01.mp4">
+        <source src="clips/G04-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>CANN位于开发框架与昇腾处理器之间</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 是华为面向 AI 计算推出的异构计算架构，从教室里写下的一个算子，到用 PyTorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：CANN分层软件架构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G04-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G04">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G05" data-group-section="G05">
+      <div class="group-head">
+        <div class="group-number">G05</div>
+        <div class="group-main"><h2>算子与 CANN 的工作</h2><p>所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。CANN 的算子库提供这些运算的实现。图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。需要多张卡共同计算时，通信库帮助它们传递数据。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>动效</span><button type="button" class="play-group" data-group="G05">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G05-01" data-group="G05" data-search="g05-01 加法、矩阵乘法等具体运算组成算子库 所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。cann 的算子库提供这些运算的实现。 v99 数学与机制动效 v99精确数学动效：逐元素加法与二维矩阵乘法，使用实际教学数值及正确计算结果。">
+      <div class="shot-head"><span class="shot-id">G05-01</span><span class="shot-category">V99 数学与机制动效</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G05-01.jpg" data-clip="clips/G05-01.mp4">
+        <source src="clips/G05-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>加法、矩阵乘法等具体运算组成算子库</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。CANN 的算子库提供这些运算的实现。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99精确数学动效：逐元素加法与二维矩阵乘法，使用实际教学数值及正确计算结果。</p></details>
+        <div class="shot-actions"><a href="clips/G05-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G05">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G05-02" data-group="G05" data-search="g05-02 图引擎组织依赖关系，运行时安排执行顺序 图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。 v99白红三维动态场景 v99重新设计的动态场景：计算图依赖关系。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G05-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G05-02.jpg" data-clip="clips/G05-02.mp4">
+        <source src="clips/G05-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>图引擎组织依赖关系，运行时安排执行顺序</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：计算图依赖关系。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G05-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G05">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G05-03" data-group="G05" data-search="g05-03 通信库让多张计算卡之间真正发生数据交换 需要多张卡共同计算时，通信库帮助它们传递数据。 v99白红三维动态场景 v99重新设计的动态场景：多卡通信网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G05-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G05-03.jpg" data-clip="clips/G05-03.mp4">
+        <source src="clips/G05-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>通信库让多张计算卡之间真正发生数据交换</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">需要多张卡共同计算时，通信库帮助它们传递数据。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：多卡通信网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G05-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G05">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G06" data-group-section="G06">
+      <div class="group-head">
+        <div class="group-number">G06</div>
+        <div class="group-main"><h2>灵衢与韬定律</h2><p>一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。对 CANN 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。</p></div>
+        <div class="group-meta"><b>4个片段</b><span>三维动效</span><button type="button" class="play-group" data-group="G06">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G06-01" data-group="G06" data-search="g06-01 模型执行由计算步骤和环节协同共同决定 一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。 v99白红三维动态场景 v99重新设计的动态场景：模型跨卡执行链。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G06-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G06-01.jpg" data-clip="clips/G06-01.mp4">
+        <source src="clips/G06-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>模型执行由计算步骤和环节协同共同决定</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：模型跨卡执行链。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G06-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G06">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G06-02" data-group="G06" data-search="g06-02 灵衢总线跨越服务器物理边界连接多个设备 灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。 v99白红三维动态场景 v99重新设计的动态场景：灵衢总线空间结构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G06-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G06-02.jpg" data-clip="clips/G06-02.mp4">
+        <source src="clips/G06-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>灵衢总线跨越服务器物理边界连接多个设备</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：灵衢总线空间结构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G06-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G06">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G06-03" data-group="G06" data-search="g06-03 韬定律的时间缩微从器件逐层展开到系统 华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。 官方技术图示动态镜头 使用韬定律官方figure 1原图，保留图注；画面不显示τ，旁白只读韬定律。">
+      <div class="shot-head"><span class="shot-id">G06-03</span><span class="shot-category">官方技术图示动态镜头</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G06-03.jpg" data-clip="clips/G06-03.mp4">
+        <source src="clips/G06-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>韬定律的时间缩微从器件逐层展开到系统</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>使用韬定律官方Figure 1原图，保留图注；画面不显示τ，旁白只读韬定律。</p></details>
+        <div class="shot-actions"><a href="clips/G06-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G06">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G06-04" data-group="G06" data-search="g06-04 系统工程落到开发者能参与的两个具体入口 对 cann 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。 v99白红三维动态场景 v99重新设计的动态场景：代码到模型的软件链路。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G06-04</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G06-04.jpg" data-clip="clips/G06-04.mp4">
+        <source src="clips/G06-04.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>系统工程落到开发者能参与的两个具体入口</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">对 CANN 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：代码到模型的软件链路。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G06-04.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G06">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G07" data-group-section="G07">
+      <div class="group-head">
+        <div class="group-number">G07</div>
+        <div class="group-main"><h2>从第一个算子开始</h2><p>CANN 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 CANNLab 正式开放。学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？<br><br>从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。</p></div>
+        <div class="group-meta"><b>4个片段</b><span>实拍＋动效</span><button type="button" class="play-group" data-group="G07">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G07-01" data-group="G07" data-search="g07-01 从cann开源社区进入真实cannlab平台 cann 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 cannlab 正式开放。 真实平台录屏 先展示开源社区入口，再展示cannlab真实平台；两段分别取自不同原始录屏。">
+      <div class="shot-head"><span class="shot-id">G07-01</span><span class="shot-category">真实平台录屏</span><span class="duration">8.5s</span></div>
+      <video controls preload="none" playsinline poster="posters/G07-01.jpg" data-clip="clips/G07-01.mp4">
+        <source src="clips/G07-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>从CANN开源社区进入真实CANNLab平台</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 CANNLab 正式开放。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>先展示开源社区入口，再展示CANNLab真实平台；两段分别取自不同原始录屏。</p></details>
+        <div class="shot-actions"><a href="clips/G07-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G07">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G07-02" data-group="G07" data-search="g07-02 ascend c代码中的sigmoid算子成为画面主角 学生可以直接使用昇腾算力，用 ascend c 写下第一行代码，动手实现一个具体的算子，例如 sigmoid。 真实课程录屏＋v99 sigmoid动效 前段保留真实ascend c课程录屏；后段通过数学函数曲线和输入输出变化解释sigmoid，不冒充设备实测或课程中同一个代码示例。">
+      <div class="shot-head"><span class="shot-id">G07-02</span><span class="shot-category">真实课程录屏＋V99 Sigmoid动效</span><span class="duration">10.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G07-02.jpg" data-clip="clips/G07-02.mp4">
+        <source src="clips/G07-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>Ascend C代码中的Sigmoid算子成为画面主角</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>前段保留真实Ascend C课程录屏；后段通过数学函数曲线和输入输出变化解释Sigmoid，不冒充设备实测或课程中同一个代码示例。</p></details>
+        <div class="shot-actions"><a href="clips/G07-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G07">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G07-03" data-group="G07" data-search="g07-03 同一组输入分别进入自写算子与参考实现 给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？ v99 数学与机制动效 同一输入进入自写算子与参考实现，分别得到输出a、b，再比较是否一致；不预设测试通过。">
+      <div class="shot-head"><span class="shot-id">G07-03</span><span class="shot-category">V99 数学与机制动效</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G07-03.jpg" data-clip="clips/G07-03.mp4">
+        <source src="clips/G07-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>同一组输入分别进入自写算子与参考实现</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>同一输入进入自写算子与参考实现，分别得到输出A、B，再比较是否一致；不预设测试通过。</p></details>
+        <div class="shot-actions"><a href="clips/G07-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G07">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G07-04" data-group="G07" data-search="g07-04 第一个算子沿一条连续路径走向优化、比赛和真实模型 从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。 v99白红三维动态场景 v99重新设计的动态场景：开发者工作台与设备验证。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G07-04</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G07-04.jpg" data-clip="clips/G07-04.mp4">
+        <source src="clips/G07-04.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>第一个算子沿一条连续路径走向优化、比赛和真实模型</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：开发者工作台与设备验证。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G07-04.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G07">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G08" data-group-section="G08">
+      <div class="group-head">
+        <div class="group-number">G08</div>
+        <div class="group-main"><h2>从学习走向挑战赛</h2><p>CANN 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。启航营和高校俱乐部承接课程与交流，CANNJudge 为算子练习提供在线评测。开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>实拍</span><button type="button" class="play-group" data-group="G08">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G08-01" data-group="G08" data-search="g08-01 学、练、赛、证、聘是一条连续培养路径 cann 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。 v99白红三维动态场景 v99重新设计的动态场景：学练赛证聘成长路径。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G08-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G08-01.jpg" data-clip="clips/G08-01.mp4">
+        <source src="clips/G08-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>学、练、赛、证、聘是一条连续培养路径</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：学练赛证聘成长路径。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G08-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G08">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G08-02" data-group="G08" data-search="g08-02 启航营课堂与cannjudge在线评测构成学习现场 启航营和高校俱乐部承接课程与交流，cannjudge 为算子练习提供在线评测。 真实课堂照片＋平台录屏 前段为福州大学cann启航营导师辅导照片，后段为cannjudge真实界面录屏。">
+      <div class="shot-head"><span class="shot-id">G08-02</span><span class="shot-category">真实课堂照片＋平台录屏</span><span class="duration">6.5s</span></div>
+      <video controls preload="none" playsinline poster="posters/G08-02.jpg" data-clip="clips/G08-02.mp4">
+        <source src="clips/G08-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>启航营课堂与CANNJudge在线评测构成学习现场</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">启航营和高校俱乐部承接课程与交流，CANNJudge 为算子练习提供在线评测。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>前段为福州大学CANN启航营导师辅导照片，后段为CANNJudge真实界面录屏。</p></details>
+        <div class="shot-actions"><a href="clips/G08-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G08">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G08-03" data-group="G08" data-search="g08-03 开发者带着实现走进挑战赛和工程实训 开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。 v99白红三维动态场景 v99重新设计的动态场景：挑战任务工程实训场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G08-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G08-03.jpg" data-clip="clips/G08-03.mp4">
+        <source src="clips/G08-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>开发者带着实现走进挑战赛和工程实训</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：挑战任务工程实训场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G08-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G08">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G09" data-group-section="G09">
+      <div class="group-head">
+        <div class="group-number">G09</div>
+        <div class="group-main"><h2>Kimi 融合算子案例</h2><p>让真实模型成为下一道练习。<br><br>2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。模型推理会连续执行许多计算步骤。如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。<br><br>这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。</p></div>
+        <div class="group-meta"><b>7个片段</b><span>三维动效</span><button type="button" class="play-group" data-group="G09">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G09-01" data-group="G09" data-search="g09-01 从单个算子练习自然进入真实模型计算图 让真实模型成为下一道练习。 v99白红三维动态场景 v99重新设计的动态场景：计算图节点激活。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G09-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-01.jpg" data-clip="clips/G09-01.mp4">
+        <source src="clips/G09-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>从单个算子练习自然进入真实模型计算图</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">让真实模型成为下一道练习。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：计算图节点激活。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G09-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-02" data-group="G09" data-search="g09-02 真实kimi k3公开样例呈现950pr/950dt与megakda支持关系 2026 年 10 月，kimi k3 在昇腾 950pr、950dt 系列上的推理新增了对 megakda 融合算子的支持。 真实kimi k3公开样例录屏 真实公开样例/配置页面；不将仓库录屏说成模型运行录像。">
+      <div class="shot-head"><span class="shot-id">G09-02</span><span class="shot-category">真实Kimi K3公开样例录屏</span><span class="duration">8.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-02.jpg" data-clip="clips/G09-02.mp4">
+        <source src="clips/G09-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>真实Kimi K3公开样例呈现950PR/950DT与MegaKDA支持关系</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>真实公开样例/配置页面；不将仓库录屏说成模型运行录像。</p></details>
+        <div class="shot-actions"><a href="clips/G09-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-03" data-group="G09" data-search="g09-03 模型推理由多个计算步骤连续组成 模型推理会连续执行许多计算步骤。 v99白红三维动态场景 v99重新设计的动态场景：矩阵算子计算流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G09-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-03.jpg" data-clip="clips/G09-03.mp4">
+        <source src="clips/G09-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>模型推理由多个计算步骤连续组成</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">模型推理会连续执行许多计算步骤。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：矩阵算子计算流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G09-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-04" data-group="G09" data-search="g09-04 中间张量在多个算子之间反复读写和传递 如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。 v99白红三维动态场景 v99重新设计的动态场景：张量读写与传递。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G09-04</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-04.jpg" data-clip="clips/G09-04.mp4">
+        <source src="clips/G09-04.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>中间张量在多个算子之间反复读写和传递</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：张量读写与传递。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G09-04.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-05" data-group="G09" data-search="g09-05 多个相邻计算节点合并为一个融合算子 算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。 v99白红三维动态场景 v99重新设计的动态场景：融合算子连续执行。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G09-05</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-05.jpg" data-clip="clips/G09-05.mp4">
+        <source src="clips/G09-05.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>多个相邻计算节点合并为一个融合算子</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：融合算子连续执行。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G09-05.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-06" data-group="G09" data-search="g09-06 prefill与decode两条路径分别对应flashkda和megakda/replayssm 这份 kimi k3 样例的默认配置中，prefill（输入处理阶段）使用 flashkda 融合算子；decode（逐 token 生成阶段）默认启用 megakda，并结合 replayssm 管理推测解码中的状态回放。 v99 数学与机制动效 依据当前旁白中的公开样例默认配置，明确prefill/flashkda、decode/megakda以及replayssm状态回放关系；为配置示意，不代表内部硬件拓扑。">
+      <div class="shot-head"><span class="shot-id">G09-06</span><span class="shot-category">V99 数学与机制动效</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-06.jpg" data-clip="clips/G09-06.mp4">
+        <source src="clips/G09-06.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>Prefill与Decode两条路径分别对应FlashKDA和MegaKDA/ReplaySSM</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>依据当前旁白中的公开样例默认配置，明确Prefill/FlashKDA、Decode/MegaKDA以及ReplaySSM状态回放关系；为配置示意，不代表内部硬件拓扑。</p></details>
+        <div class="shot-actions"><a href="clips/G09-06.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G09-07" data-group="G09" data-search="g09-07 开发者从公开样例中对照融合算子替代的原步骤 有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。 v99 数学与机制动效 分步执行与融合执行的动态对照：活动算子逐步点亮，中间张量写入和读取路径可见；融合算子逐步接管。通用机制示例，不虚构kimi实测结果。">
+      <div class="shot-head"><span class="shot-id">G09-07</span><span class="shot-category">V99 数学与机制动效</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G09-07.jpg" data-clip="clips/G09-07.mp4">
+        <source src="clips/G09-07.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>开发者从公开样例中对照融合算子替代的原步骤</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>分步执行与融合执行的动态对照：活动算子逐步点亮，中间张量写入和读取路径可见；融合算子逐步接管。通用机制示例，不虚构Kimi实测结果。</p></details>
+        <div class="shot-actions"><a href="clips/G09-07.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G09">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G10" data-group-section="G10">
+      <div class="group-head">
+        <div class="group-number">G10</div>
+        <div class="group-main"><h2>怎样参与代码贡献</h2><p>从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。你可以在仓库里提交问题报告，也就是 Issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>动效</span><button type="button" class="play-group" data-group="G10">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G10-01" data-group="G10" data-search="g10-01 开发者发现一个具体问题，复现成为贡献的起点 从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。 真实issue复现记录 真实recipes issue #622复现记录；不暗示它与后续pypto pr为同一事件。">
+      <div class="shot-head"><span class="shot-id">G10-01</span><span class="shot-category">真实Issue复现记录</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G10-01.jpg" data-clip="clips/G10-01.mp4">
+        <source src="clips/G10-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>开发者发现一个具体问题，复现成为贡献的起点</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>真实Recipes Issue #622复现记录；不暗示它与后续PyPTO PR为同一事件。</p></details>
+        <div class="shot-actions"><a href="clips/G10-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G10">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G10-02" data-group="G10" data-search="g10-02 issue中的环境、操作步骤和现象进入代码修改流程 你可以在仓库里提交问题报告，也就是 issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。 v99白红三维动态场景 v99重新设计的动态场景：issue到merge贡献流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G10-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G10-02.jpg" data-clip="clips/G10-02.mp4">
+        <source src="clips/G10-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>Issue中的环境、操作步骤和现象进入代码修改流程</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">你可以在仓库里提交问题报告，也就是 Issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：Issue到Merge贡献流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G10-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G10">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G10-03" data-group="G10" data-search="g10-03 维护者讨论、测试和评审后决定是否合入 维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。 v99白红三维动态场景 v99重新设计的动态场景：代码评审与合入闸门。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G10-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G10-03.jpg" data-clip="clips/G10-03.mp4">
+        <source src="clips/G10-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>维护者讨论、测试和评审后决定是否合入</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：代码评审与合入闸门。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G10-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G10">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G11" data-group-section="G11">
+      <div class="group-head">
+        <div class="group-number">G11</div>
+        <div class="group-main"><h2>PyPTO 编译优化案例</h2><p>PyPTO 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 SplitReshape 的编译 Pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>动效</span><button type="button" class="play-group" data-group="G11">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G11-01" data-group="G11" data-search="g11-01 pypto公开基准记录同一测试图上的splitreshape优化 pypto 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 splitreshape 的编译 pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。 真实pypto性能证据 公开pr性能表；保留同一341,010算子测试图与原始条件。">
+      <div class="shot-head"><span class="shot-id">G11-01</span><span class="shot-category">真实PyPTO性能证据</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G11-01.jpg" data-clip="clips/G11-01.mp4">
+        <source src="clips/G11-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>PyPTO公开基准记录同一测试图上的SplitReshape优化</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">PyPTO 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 SplitReshape 的编译 Pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>公开PR性能表；保留同一341,010算子测试图与原始条件。</p></details>
+        <div class="shot-actions"><a href="clips/G11-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G11">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G11-02" data-group="G11" data-search="g11-02 真实代码差异说明splitreshape改动发生在哪里 代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。 真实代码差异录屏 pypto pr #3931代码差异记录，不声称本地重新执行。">
+      <div class="shot-head"><span class="shot-id">G11-02</span><span class="shot-category">真实代码差异录屏</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G11-02.jpg" data-clip="clips/G11-02.mp4">
+        <source src="clips/G11-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>真实代码差异说明SplitReshape改动发生在哪里</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>PyPTO PR #3931代码差异记录，不声称本地重新执行。</p></details>
+        <div class="shot-actions"><a href="clips/G11-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G11">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G11-03" data-group="G11" data-search="g11-03 局部改进通过公开评审合入，成为可复用成果 一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。 真实pr评审合入记录 pypto pr #3931公开评审与合入记录。">
+      <div class="shot-head"><span class="shot-id">G11-03</span><span class="shot-category">真实PR评审合入记录</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G11-03.jpg" data-clip="clips/G11-03.mp4">
+        <source src="clips/G11-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>局部改进通过公开评审合入，成为可复用成果</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>PyPTO PR #3931公开评审与合入记录。</p></details>
+        <div class="shot-actions"><a href="clips/G11-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G11">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G12" data-group-section="G12">
+      <div class="group-head">
+        <div class="group-number">G12</div>
+        <div class="group-main"><h2>社区里的持续协作</h2><p>除了单次修改，社区也有围绕同一方向持续开展的协作。Recipes 工作组完善模型实践样例，ops-transformer 工作组共建 Transformer 模型相关的算子。开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。</p></div>
+        <div class="group-meta"><b>2个片段</b><span>实拍</span><button type="button" class="play-group" data-group="G12">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G12-01" data-group="G12" data-search="g12-01 recipes与ops-transformer围绕不同方向持续协作 除了单次修改，社区也有围绕同一方向持续开展的协作。recipes 工作组完善模型实践样例，ops-transformer 工作组共建 transformer 模型相关的算子。 真实工作组录屏 分别展示recipes与ops-transformer工作组页面，不重复同一来源。">
+      <div class="shot-head"><span class="shot-id">G12-01</span><span class="shot-category">真实工作组录屏</span><span class="duration">8.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G12-01.jpg" data-clip="clips/G12-01.mp4">
+        <source src="clips/G12-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>Recipes与ops-transformer围绕不同方向持续协作</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">除了单次修改，社区也有围绕同一方向持续开展的协作。Recipes 工作组完善模型实践样例，ops-transformer 工作组共建 Transformer 模型相关的算子。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>分别展示Recipes与ops-transformer工作组页面，不重复同一来源。</p></details>
+        <div class="shot-actions"><a href="clips/G12-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G12">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G12-02" data-group="G12" data-search="g12-02 开发者从议题和公开讨论中找到可参与任务 开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。 真实公开议题/路线图录屏 ops-transformer公开议题与路线图入口，不暗示未发生的协作结果。">
+      <div class="shot-head"><span class="shot-id">G12-02</span><span class="shot-category">真实公开议题/路线图录屏</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G12-02.jpg" data-clip="clips/G12-02.mp4">
+        <source src="clips/G12-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>开发者从议题和公开讨论中找到可参与任务</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>ops-transformer公开议题与路线图入口，不暗示未发生的协作结果。</p></details>
+        <div class="shot-actions"><a href="clips/G12-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G12">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G13" data-group-section="G13">
+      <div class="group-head">
+        <div class="group-number">G13</div>
+        <div class="group-main"><h2>行业需求如何进入社区</h2><p>当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 CANN 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 SIG。CANN 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 SIG。行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>实拍＋动效</span><button type="button" class="play-group" data-group="G13">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G13-01" data-group="G13" data-search="g13-01 行业问题通过sig组织进入cann开发者社区 当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 cann 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 sig。 真实官方sig目录证据 cann官方智能交通sig目录/readme录屏，不展示未经核实的sig总数。">
+      <div class="shot-head"><span class="shot-id">G13-01</span><span class="shot-category">真实官方SIG目录证据</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G13-01.jpg" data-clip="clips/G13-01.mp4">
+        <source src="clips/G13-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>行业问题通过SIG组织进入CANN开发者社区</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 CANN 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 SIG。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>CANN官方智能交通SIG目录/README录屏，不展示未经核实的SIG总数。</p></details>
+        <div class="shot-actions"><a href="clips/G13-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G13">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G13-02" data-group="G13" data-search="g13-02 五个行业领域围绕同一个社区节点展开 cann 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 sig。 v99白红三维动态场景 v99重新设计的动态场景：行业节点协作网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G13-02</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G13-02.jpg" data-clip="clips/G13-02.mp4">
+        <source src="clips/G13-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>五个行业领域围绕同一个社区节点展开</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 SIG。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业节点协作网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G13-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G13">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G13-03" data-group="G13" data-search="g13-03 行业专家把现场问题转化为算子、工具和应用样例 行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。 v99白红三维动态场景 v99重新设计的动态场景：行业需求到工具转化。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G13-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G13-03.jpg" data-clip="clips/G13-03.mp4">
+        <source src="clips/G13-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>行业专家把现场问题转化为算子、工具和应用样例</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业需求到工具转化。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G13-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G13">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G14" data-group-section="G14">
+      <div class="group-head">
+        <div class="group-number">G14</div>
+        <div class="group-main"><h2>智慧交通案例</h2><p>拿智慧交通来说。一张高速事故工单，记录了现场发生的事。智能交通 SIG 开源的 TRIP 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。</p></div>
+        <div class="group-meta"><b>2个片段</b><span>动效</span><button type="button" class="play-group" data-group="G14">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G14-01" data-group="G14" data-search="g14-01 智慧交通从一张高速事故工单开始 拿智慧交通来说。一张高速事故工单，记录了现场发生的事。 真实trip项目文档录屏 trip公开项目文档/教程，不代表本地执行了真实交通模型。">
+      <div class="shot-head"><span class="shot-id">G14-01</span><span class="shot-category">真实TRIP项目文档录屏</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G14-01.jpg" data-clip="clips/G14-01.mp4">
+        <source src="clips/G14-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>智慧交通从一张高速事故工单开始</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">拿智慧交通来说。一张高速事故工单，记录了现场发生的事。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>TRIP公开项目文档/教程，不代表本地执行了真实交通模型。</p></details>
+        <div class="shot-actions"><a href="clips/G14-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G14">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G14-02" data-group="G14" data-search="g14-02 trip提取位置和车道占用，再形成风险与处置建议 智能交通 sig 开源的 trip 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。 白红三维动效 事故工单信息提取、位置映射与风险处置建议的机制示意。">
+      <div class="shot-head"><span class="shot-id">G14-02</span><span class="shot-category">白红三维动效</span><span class="duration">6.5s</span></div>
+      <video controls preload="none" playsinline poster="posters/G14-02.jpg" data-clip="clips/G14-02.mp4">
+        <source src="clips/G14-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>TRIP提取位置和车道占用，再形成风险与处置建议</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">智能交通 SIG 开源的 TRIP 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>事故工单信息提取、位置映射与风险处置建议的机制示意。</p></details>
+        <div class="shot-actions"><a href="clips/G14-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G14">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G15" data-group-section="G15">
+      <div class="group-head">
+        <div class="group-number">G15</div>
+        <div class="group-main"><h2>多卡通信案例</h2><p>一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 ASC-COMM 通信编程库，DeepSeek 团队开发了 DeepEP 通信库。DeepEP 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。</p></div>
+        <div class="group-meta"><b>3个片段</b><span>实拍＋动效</span><button type="button" class="play-group" data-group="G15">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G15-01" data-group="G15" data-search="g15-01 asc-comm与deepep分别进入多卡通信链路 一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 asc-comm 通信编程库，deepseek 团队开发了 deepep 通信库。 真实通信库资料录屏 前段为asc-comm官方资料，后段为deepep公开部署文档，来源分别标注。">
+      <div class="shot-head"><span class="shot-id">G15-01</span><span class="shot-category">真实通信库资料录屏</span><span class="duration">8.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G15-01.jpg" data-clip="clips/G15-01.mp4">
+        <source src="clips/G15-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>ASC-COMM与DeepEP分别进入多卡通信链路</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 ASC-COMM 通信编程库，DeepSeek 团队开发了 DeepEP 通信库。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>前段为ASC-COMM官方资料，后段为DeepEP公开部署文档，来源分别标注。</p></details>
+        <div class="shot-actions"><a href="clips/G15-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G15">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G15-02" data-group="G15" data-search="g15-02 deepep把数据分发到多卡并汇总结果，性能数字绑定测试条件 deepep 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。 v99 三维通信动效＋真实性能证据 先展示dispatch/combine通信机制，再保留原公开ep8性能证据；带宽数字只适用于原测试条件，不外推至ep128。">
+      <div class="shot-head"><span class="shot-id">G15-02</span><span class="shot-category">V99 三维通信动效＋真实性能证据</span><span class="duration">9.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G15-02.jpg" data-clip="clips/G15-02.mp4">
+        <source src="clips/G15-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>DeepEP把数据分发到多卡并汇总结果，性能数字绑定测试条件</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">DeepEP 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>先展示Dispatch/Combine通信机制，再保留原公开EP8性能证据；带宽数字只适用于原测试条件，不外推至EP128。</p></details>
+        <div class="shot-actions"><a href="clips/G15-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G15">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G15-03" data-group="G15" data-search="g15-03 从超节点到单卡都能找到公开部署指南 如今，从超节点到单卡，开发者都可以在 cann 社区找到公开的部署指南。 真实部署指南录屏 deepep公开安装与部署指南，不重复性能表画面。">
+      <div class="shot-head"><span class="shot-id">G15-03</span><span class="shot-category">真实部署指南录屏</span><span class="duration">6.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G15-03.jpg" data-clip="clips/G15-03.mp4">
+        <source src="clips/G15-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>从超节点到单卡都能找到公开部署指南</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>DeepEP公开安装与部署指南，不重复性能表画面。</p></details>
+        <div class="shot-actions"><a href="clips/G15-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G15">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G16" data-group-section="G16">
+      <div class="group-head">
+        <div class="group-number">G16</div>
+        <div class="group-main"><h2>QQ 音乐案例</h2><p>从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。</p></div>
+        <div class="group-meta"><b>1个片段</b><span>动效</span><button type="button" class="play-group" data-group="G16">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G16-01" data-group="G16" data-search="g16-01 鸿蒙设备上的qq音乐人声与伴奏分离，bandnorm对应公开算子实践 从超节点到手中的鸿蒙设备，cann 的算子也用在了 qq 音乐的人声与伴奏分离中。这项实践里的 bandnorm 算子，已经在社区开源。 白红音频动效＋真实应用文档 先用波形演绎人声/伴奏分离，再展示bandnorm公开文档；不伪造qq音乐app界面。">
+      <div class="shot-head"><span class="shot-id">G16-01</span><span class="shot-category">白红音频动效＋真实应用文档</span><span class="duration">9.6s</span></div>
+      <video controls preload="none" playsinline poster="posters/G16-01.jpg" data-clip="clips/G16-01.mp4">
+        <source src="clips/G16-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>鸿蒙设备上的QQ音乐人声与伴奏分离，BandNorm对应公开算子实践</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>先用波形演绎人声/伴奏分离，再展示BandNorm公开文档；不伪造QQ音乐App界面。</p></details>
+        <div class="shot-actions"><a href="clips/G16-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G16">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section>
+    <section class="group" id="G17" data-group-section="G17">
+      <div class="group-head">
+        <div class="group-number">G17</div>
+        <div class="group-main"><h2>总结与收尾</h2><p>从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 CANN 汇聚成开放的实践。当这些成果成为下一批开发者的起点，下一次 AI 的革新，又会从谁的手中开始？<br><br>国产算力的价值，最终要在千行百业中实现。CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。<br><br>CANN 赋能千行百业。</p></div>
+        <div class="group-meta"><b>6个片段</b><span>实拍＋品牌片尾</span><button type="button" class="play-group" data-group="G17">连续播放本段</button></div>
+      </div>
+      <div class="shot-grid">
+    <article class="shot" id="shot-G17-01" data-group="G17" data-search="g17-01 交通研判、多卡通信和音乐分离三类实践汇聚到cann 从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 cann 汇聚成开放的实践。 v99白红三维动态场景 v99重新设计的动态场景：多领域实践汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G17-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-01.jpg" data-clip="clips/G17-01.mp4">
+        <source src="clips/G17-01.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>交通研判、多卡通信和音乐分离三类实践汇聚到CANN</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 CANN 汇聚成开放的实践。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：多领域实践汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G17-01.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G17-02" data-group="G17" data-search="g17-02 问题最终落到下一位开发者身上 当这些成果成为下一批开发者的起点，下一次 ai 的革新，又会从谁的手中开始？ 开发者社区影像 使用前已选定的开发者社区蒙太奇，不将其标注为具体课堂或挑战赛。">
+      <div class="shot-head"><span class="shot-id">G17-02</span><span class="shot-category">开发者社区影像</span><span class="duration">7.2s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-02.jpg" data-clip="clips/G17-02.mp4">
+        <source src="clips/G17-02.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>问题最终落到下一位开发者身上</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">当这些成果成为下一批开发者的起点，下一次 AI 的革新，又会从谁的手中开始？</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>使用前已选定的开发者社区蒙太奇，不将其标注为具体课堂或挑战赛。</p></details>
+        <div class="shot-actions"><a href="clips/G17-02.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G17-03" data-group="G17" data-search="g17-03 国产算力的价值落到真实行业问题和应用空间 国产算力的价值，最终要在千行百业中实现。 v99白红三维动态场景 v99重新设计的动态场景：产业场景与开放生态。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G17-03</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-03.jpg" data-clip="clips/G17-03.mp4">
+        <source src="clips/G17-03.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>国产算力的价值落到真实行业问题和应用空间</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">国产算力的价值，最终要在千行百业中实现。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：产业场景与开放生态。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G17-03.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G17-04" data-group="G17" data-search="g17-04 算子、模型部署与开发者社群组成开放技术链条 cann 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。 v99白红三维动态场景 v99重新设计的动态场景：软件架构层级。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G17-04</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-04.jpg" data-clip="clips/G17-04.mp4">
+        <source src="clips/G17-04.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>算子、模型部署与开发者社群组成开放技术链条</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：软件架构层级。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G17-04.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G17-05" data-group="G17" data-search="g17-05 更多行业参与建设底座，下一代开发者从社区走出 当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 ai 开发者，或许就从 cann 开源社区走出来。 v99白红三维动态场景 v99重新设计的动态场景：开发者社区协作空间。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。">
+      <div class="shot-head"><span class="shot-id">G17-05</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-05.jpg" data-clip="clips/G17-05.mp4">
+        <source src="clips/G17-05.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>更多行业参与建设底座，下一代开发者从社区走出</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：开发者社区协作空间。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
+        <div class="shot-actions"><a href="clips/G17-05.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article>
+    <article class="shot" id="shot-G17-06" data-group="G17" data-search="g17-06 cann品牌标识在算力与行业网络汇聚后收尾 cann 赋能千行百业。 cann品牌片尾 使用原始cann标识；不擅自标注官方出品或官方发布。">
+      <div class="shot-head"><span class="shot-id">G17-06</span><span class="shot-category">CANN品牌片尾</span><span class="duration">5.0s</span></div>
+      <video controls preload="none" playsinline poster="posters/G17-06.jpg" data-clip="clips/G17-06.mp4">
+        <source src="clips/G17-06.mp4" type="video/mp4">
+        你的浏览器不支持HTML5视频。
+      </video>
+      <div class="shot-body">
+        <h3>CANN品牌标识在算力与行业网络汇聚后收尾</h3>
+        <div class="voice-label">对应旁白</div>
+        <p class="voice">CANN 赋能千行百业。</p>
+        <details class="shot-note"><summary>素材与画面说明</summary><p>使用原始CANN标识；不擅自标注官方出品或官方发布。</p></details>
+        <div class="shot-actions"><a href="clips/G17-06.mp4" download>下载本段视频</a><button type="button" class="play-next" data-group="G17">从本段开始顺序播放</button></div>
+      </div>
+    </article></div>
+    </section></div>
+<div class="empty" id="empty">没有找到匹配的片段。</div>
+<footer><span>CANN V99 / 动效升级审阅版</span><span>旁白沿用current_script　｜　发布主体未确认　｜　无配音预览</span></footer>
+</div>
+<script>
+const cards=[...document.querySelectorAll('.shot')],groups=[...document.querySelectorAll('.group')];
+const search=document.getElementById('search'),filter=document.getElementById('groupFilter');
+function applyFilter(){
+ const q=(search.value||'').trim().toLowerCase(),g=filter.value;let n=0;
+ for(const c of cards){const ok=(!g||c.dataset.group===g)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)n++;}
+ for(const section of groups){const any=[...section.querySelectorAll('.shot')].some(x=>!x.hidden);section.hidden=!any;}
+ document.getElementById('result').textContent='显示 '+n+' / '+cards.length+' 个片段';
+ document.getElementById('empty').style.display=n?'none':'block';
+}
+search.addEventListener('input',applyFilter);filter.addEventListener('change',applyFilter);
+let sequence=[];let sequenceIndex=-1;
+function stopAll(){document.querySelectorAll('video').forEach(v=>{v.pause();});}
+function playSequence(list){
+ stopAll();sequence=list;sequenceIndex=0;
+ const next=()=>{if(sequenceIndex>=sequence.length)return;const v=sequence[sequenceIndex++];v.scrollIntoView({behavior:'smooth',block:'center'});v.currentTime=0;v.play().catch(()=>{});};
+ sequence.forEach(v=>v.onended=null);
+ sequence.forEach((v,i)=>v.onended=()=>{if(i===sequenceIndex-1)next();});
+ next();
+}
+document.getElementById('playAll').addEventListener('click',()=>playSequence(cards.filter(c=>!c.hidden).map(c=>c.querySelector('video'))));
+document.getElementById('pauseAll').addEventListener('click',()=>stopAll());
+document.querySelectorAll('.play-group').forEach(b=>b.addEventListener('click',()=>{
+ const g=b.dataset.group;filter.value=g;applyFilter();playSequence(cards.filter(c=>c.dataset.group===g).map(c=>c.querySelector('video')));
+}));
+document.querySelectorAll('.play-next').forEach(b=>b.addEventListener('click',()=>{
+ const g=b.dataset.group;filter.value=g;applyFilter();const card=b.closest('.shot');const list=cards.filter(c=>c.dataset.group===g);playSequence(list.slice(list.indexOf(card)).map(c=>c.querySelector('video')));
+}));
+</script>
+</body></html>

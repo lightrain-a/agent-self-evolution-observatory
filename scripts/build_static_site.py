@@ -35,6 +35,7 @@ PUBLIC_DIRS = (
     "seed-causalwm",
     "data-preparation-demo",  # Explicitly synthetic, independently rendered examples only.
     "cann-v98",  # CANN V98 customer-review microsite: only pre-audited public HTML, clips and posters.
+    "cann-v99",  # CANN V99 motion-upgrade review, separate from V98.
 )
 GENERATED_PATTERNS = ("*.js", "*.json")
 TEXT_PUBLIC_SUFFIXES = {"", ".html", ".css", ".js", ".json", ".svg", ".txt", ".tex", ".xml", ".webmanifest", ".md", ".tsv"}
@@ -484,6 +485,13 @@ def build() -> Path:
         OUTPUT / "cann-v98" / "clips" / "G01-01.mp4",
         OUTPUT / "cann-v98" / "clips" / "G17-06.mp4",
     )
+    required = required + (
+        OUTPUT / "cann-v99" / "index.html",
+        OUTPUT / "cann-v99" / "CANN_V99_52shot_silent_preview.mp4",
+        OUTPUT / "cann-v99" / "shot_clip_manifest.json",
+        OUTPUT / "cann-v99" / "clips" / "G01-01.mp4",
+        OUTPUT / "cann-v99" / "clips" / "G17-06.mp4",
+    )
     missing = [str(path.relative_to(OUTPUT)) for path in required if not path.exists()]
     if missing:
         raise RuntimeError("Static site is missing required files: " + ", ".join(missing))
@@ -491,6 +499,11 @@ def build() -> Path:
     cann_posters = sorted((OUTPUT / "cann-v98" / "posters").glob("G*.jpg"))
     if len(cann_clips) != 52 or len(cann_posters) != 52:
         raise RuntimeError(f"CANN V98 static review must contain 52 clips and 52 posters, found {len(cann_clips)} clips and {len(cann_posters)} posters")
+
+    v99_clips = sorted((OUTPUT / "cann-v99" / "clips").glob("G*.mp4"))
+    v99_posters = sorted((OUTPUT / "cann-v99" / "posters").glob("G*.jpg"))
+    if len(v99_clips) != 52 or len(v99_posters) != 52:
+        raise RuntimeError(f"CANN V99 static review must contain 52 clips and 52 posters, found {len(v99_clips)} clips and {len(v99_posters)} posters")
 
     forbidden = (
         OUTPUT / ".env",
