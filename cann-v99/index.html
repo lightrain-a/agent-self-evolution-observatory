@@ -85,6 +85,14 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 .quality-bar label{font-weight:700;font-size:13px;color:#343c42}.quality-bar select{border:1px solid #d5dce0;border-radius:6px;padding:7px 9px;background:#fff;font:inherit;font-size:12px;color:#222;max-width:100%}
 .quality-bar span{font-size:11px;color:#657078}.stream-button{border:1px solid #e7c6c8;border-radius:4px;padding:4px 7px;background:#fff5f5;color:#a80008;font-size:11px;font-weight:750}
 @media(max-width:680px){.quality-bar{gap:8px;padding:10px}.quality-bar span{width:100%}}
+</style><style id="subtitle-cue-style">
+.subtitle-reading-note{margin:0 0 16px;padding:12px 14px;color:#505a61;background:#fff;border:1px solid #e1e6e9;border-radius:8px;font-size:12px;line-height:1.7}
+.group-cue-count{font-size:12px!important;color:#68727a!important;margin:4px 0 0!important}
+.subtitle-cues{list-style:none;padding:0;margin:4px 0 10px;border-top:1px solid #e6eaed}
+.subtitle-cue{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:baseline;column-gap:10px;padding:8px 2px;border-bottom:1px solid #e6eaed}
+.cue-number{font-size:10px;font-weight:750;font-variant-numeric:tabular-nums;color:#9d0008}
+.cue-text{font-size:15px;line-height:1.65;color:#222b31;overflow-wrap:normal;word-break:normal}
+@media(max-width:680px){.subtitle-cue{grid-template-columns:19px minmax(0,1fr);column-gap:7px;padding:8px 0}.cue-text{font-size:14px}.subtitle-reading-note{font-size:11px}}
 </style></head>
 <body><div class="wrap">
 <header class="hero">
@@ -105,7 +113,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 </div>
 </header>
 <nav><a href="#G01">G01 算力汇聚，引出问题</a><a href="#G02">G02 昇腾 950 与多卡协作</a><a href="#G03">G03 从开发者说起</a><a href="#G04">G04 CANN 是什么</a><a href="#G05">G05 算子与 CANN 的工作</a><a href="#G06">G06 灵衢与韬定律</a><a href="#G07">G07 从第一个算子开始</a><a href="#G08">G08 从学习走向挑战赛</a><a href="#G09">G09 Kimi 融合算子案例</a><a href="#G10">G10 怎样参与代码贡献</a><a href="#G11">G11 PyPTO 编译优化案例</a><a href="#G12">G12 社区里的持续协作</a><a href="#G13">G13 行业需求如何进入社区</a><a href="#G14">G14 智慧交通案例</a><a href="#G15">G15 多卡通信案例</a><a href="#G16">G16 QQ 音乐案例</a><a href="#G17">G17 总结与收尾</a></nav>
-<div class="notice"><b>审阅说明：</b>本版是无配音动态分镜，不是最终8分钟成片。挑战赛对应位置使用概念化挑战任务动效；未将普通Meetup、峰会或其他活动画面冒充真实赛事现场。所有三维机制画面均为示意，不代表未核验的硬件拓扑、客户部署或实测结果。</div><p class="network-note">默认360p流畅播放，弱网可选240p；720p及1080p用于核对文字和细节。完整预览另有HLS自动画质分片播放器。所有视频均点击后才加载；如微信内置浏览器限制播放，可点直接打开或在系统浏览器查看。</p><div class="quality-bar"><label for="qualitySelect">网页播放画质</label><select id="qualitySelect"><option selected="" value="auto">自动流畅（360p，弱网240p）</option><option value="240">极速 240p</option><option value="360">流畅 360p</option><option value="720">高清 720p</option><option value="1080">原片 1080p</option></select><span>仅影响网页播放，不改变下载的原片。</span></div>
+<div class="notice"><b>审阅说明：</b>本版是无配音动态分镜，不是最终8分钟成片。挑战赛对应位置使用概念化挑战任务动效；未将普通Meetup、峰会或其他活动画面冒充真实赛事现场。所有三维机制画面均为示意，不代表未核验的硬件拓扑、客户部署或实测结果。</div><p class="network-note">默认360p流畅播放，弱网可选240p；720p及1080p用于核对文字和细节。完整预览另有HLS自动画质分片播放器。所有视频均点击后才加载；如微信内置浏览器限制播放，可点直接打开或在系统浏览器查看。</p><div class="quality-bar"><label for="qualitySelect">网页播放画质</label><select id="qualitySelect"><option selected="" value="auto">自动流畅（360p，弱网240p）</option><option value="240">极速 240p</option><option value="360">流畅 360p</option><option value="720">高清 720p</option><option value="1080">原片 1080p</option></select><span>仅影响网页播放，不改变下载的原片。</span></div><p class="subtitle-reading-note" id="subtitle-reading-note">旁白采用已确认的客户反馈最小化修订稿。52个镜头共 158 条字幕；每个编号代表一次字幕出现，不代表切镜。字幕按语义分行，普通标点不显示；具体时间点在配音后对齐。</p>
 <div class="full-preview">
 <div class="section-kicker">FULL SEQUENCE / 52 SHOTS</div>
 <h2>全片连续动态预览</h2>
@@ -121,7 +129,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G01" id="G01">
 <div class="group-head">
 <div class="group-number">G01</div>
-<div class="group-main"><h2>算力汇聚，引出问题</h2><p>从一张计算卡，到一整套超节点，算力不断汇聚。怎样让这些算力协同起来，真正服务千行百业？这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。</p></div>
+<div class="group-main"><h2>算力汇聚，引出问题</h2><p class="group-cue-count">本段共 6 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>实拍＋三维动效</span><button class="play-group" data-group="G01" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -130,8 +138,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G01-01.mp4" data-id="G01-01" data-low="low360/G01-01.mp4" data-poster="thumb/G01-01.jpg" data-preview="preview/G01-01.mp4" data-ultra="low240/G01-01.mp4"><div class="play-stage"><button aria-label="播放G01-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G01-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G01-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G01-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G01-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G01-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>一张计算卡逐步展开为完整超节点</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">从一张计算卡，到一整套超节点，算力不断汇聚。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G01-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">从一张计算卡 到一整套超节点</span></li><li class="subtitle-cue" data-cue-id="G01-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">算力不断汇聚</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：芯片微距与算力汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G01-01.mp4">下载1080p原片</a><button class="play-next" data-group="G01" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -141,8 +149,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G01-02.mp4" data-id="G01-02" data-low="low360/G01-02.mp4" data-poster="thumb/G01-02.jpg" data-preview="preview/G01-02.mp4" data-ultra="low240/G01-02.mp4"><div class="play-stage"><button aria-label="播放G01-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G01-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G01-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G01-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G01-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G01-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>超节点成为中心，算力向行业应用延伸</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">怎样让这些算力协同起来，真正服务千行百业？</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G01-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">怎样让这些算力协同起来</span></li><li class="subtitle-cue" data-cue-id="G01-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">真正服务千行百业</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业应用微缩场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G01-02.mp4">下载1080p原片</a><button class="play-next" data-group="G01" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -152,8 +160,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G01-03.mp4" data-id="G01-03" data-low="low360/G01-03.mp4" data-poster="thumb/G01-03.jpg" data-preview="preview/G01-03.mp4" data-ultra="low240/G01-03.mp4"><div class="play-stage"><button aria-label="播放G01-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G01-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G01-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G01-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G01-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G01-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>硬件互联与软件优化在同一画面中建立关系</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G01-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">这既需要硬件互联</span></li><li class="subtitle-cue" data-cue-id="G01-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">也离不开开发者对算子和通信实现的持续优化</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>上海CANN开发者Meetup讲者/活动现场，不作为采访证言。</p></details>
 <div class="shot-actions"><a download="" href="clips/G01-03.mp4">下载1080p原片</a><button class="play-next" data-group="G01" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -162,7 +170,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G02" id="G02">
 <div class="group-head">
 <div class="group-number">G02</div>
-<div class="group-main"><h2>昇腾 950 与多卡协作</h2><p>比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。</p></div>
+<div class="group-main"><h2>昇腾 950 与多卡协作</h2><p class="group-cue-count">本段共 5 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>2个片段</b><span>实拍＋动效</span><button class="play-group" data-group="G02" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -171,8 +179,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G02-01.mp4" data-id="G02-01" data-low="low360/G02-01.mp4" data-poster="thumb/G02-01.jpg" data-preview="preview/G02-01.mp4" data-ultra="low240/G02-01.mp4"><div class="play-stage"><button aria-label="播放G02-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G02-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G02-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G02-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G02-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G02-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>真实昇腾950超节点满幅出现</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G02-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">比如这台昇腾 950 超节点</span></li><li class="subtitle-cue" data-cue-id="G02-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">通过高速互联 把许多计算卡连接起来</span></li><li class="subtitle-cue" data-cue-id="G02-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">共同处理大型模型的计算任务</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>先展示真实昇腾950设备短镜头，再转入通用多卡协作示意。</p></details>
 <div class="shot-actions"><a download="" href="clips/G02-01.mp4">下载1080p原片</a><button class="play-next" data-group="G02" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -182,8 +190,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G02-02.mp4" data-id="G02-02" data-low="low360/G02-02.mp4" data-poster="thumb/G02-02.jpg" data-preview="preview/G02-02.mp4" data-ultra="low240/G02-02.mp4"><div class="play-stage"><button aria-label="播放G02-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G02-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G02-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G02-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G02-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G02-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>多张计算卡分工执行，数据沿互联路径传递</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G02-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">要让这些卡配合好</span></li><li class="subtitle-cue" data-cue-id="G02-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">软件还要安排每张卡做什么 数据怎样传递</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：加速卡与多卡互联。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G02-02.mp4">下载1080p原片</a><button class="play-next" data-group="G02" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -192,7 +200,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G03" id="G03">
 <div class="group-head">
 <div class="group-number">G03</div>
-<div class="group-main"><h2>从开发者说起</h2><p>宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。AI下一次的革新，也许就来自此刻正在教室里写算子的某个人。</p></div>
+<div class="group-main"><h2>从开发者说起</h2><p class="group-cue-count">本段共 4 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>2个片段</b><span>实拍</span><button class="play-group" data-group="G03" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -201,8 +209,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G03-01.mp4" data-id="G03-01" data-low="low360/G03-01.mp4" data-poster="thumb/G03-01.jpg" data-preview="preview/G03-01.mp4" data-ultra="low240/G03-01.mp4"><div class="play-stage"><button aria-label="播放G03-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G03-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G03-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G03-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G03-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G03-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>社区里的开发者正在把具体工作变成代码改进</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G03-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">宏大的算力底座由无数这样的具体工作构成</span></li><li class="subtitle-cue" data-cue-id="G03-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">今天 已经有开发者在社区里改进这些代码</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>2026年6月上海CANN开发者Meetup观众现场，不是课堂素材。</p></details>
 <div class="shot-actions"><a download="" href="clips/G03-01.mp4">下载1080p原片</a><button class="play-next" data-group="G03" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -212,8 +220,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G03-02.mp4" data-id="G03-02" data-low="low360/G03-02.mp4" data-poster="thumb/G03-02.jpg" data-preview="preview/G03-02.mp4" data-ultra="low240/G03-02.mp4"><div class="play-stage"><button aria-label="播放G03-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G03-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G03-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G03-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G03-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G03-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>把下一次AI革新落到一位正在学习的开发者</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">AI下一次的革新，也许就来自此刻正在教室里写算子的某个人。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G03-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">AI下一次的革新</span></li><li class="subtitle-cue" data-cue-id="G03-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">也许就来自此刻正在教室里写算子的某个人</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>2026年10月福州大学CANN启航营照片；以缓慢镜头运动处理，不冒充视频实拍。</p></details>
 <div class="shot-actions"><a download="" href="clips/G03-02.mp4">下载1080p原片</a><button class="play-next" data-group="G03" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -222,7 +230,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G04" id="G04">
 <div class="group-head">
 <div class="group-number">G04</div>
-<div class="group-main"><h2>CANN 是什么</h2><p>CANN 是华为面向 AI 计算推出的异构计算架构，从教室里写下的一个算子，到用 PyTorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。</p></div>
+<div class="group-main"><h2>CANN 是什么</h2><p class="group-cue-count">本段共 4 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>1个片段</b><span>动效</span><button class="play-group" data-group="G04" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -231,8 +239,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G04-01.mp4" data-id="G04-01" data-low="low360/G04-01.mp4" data-poster="thumb/G04-01.jpg" data-preview="preview/G04-01.mp4" data-ultra="low240/G04-01.mp4"><div class="play-stage"><button aria-label="播放G04-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G04-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G04-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G04-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G04-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G04-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>CANN位于开发框架与昇腾处理器之间</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 是华为面向 AI 计算推出的异构计算架构，从教室里写下的一个算子，到用 PyTorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G04-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 是华为面向 AI 计算推出的异构计算架构</span></li><li class="subtitle-cue" data-cue-id="G04-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">从教室里写下的一个算子</span></li><li class="subtitle-cue" data-cue-id="G04-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">到用 PyTorch 等框架开发的模型</span></li><li class="subtitle-cue" data-cue-id="G04-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">都可以借助这套基础软件在昇腾处理器上运行</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：CANN分层软件架构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G04-01.mp4">下载1080p原片</a><button class="play-next" data-group="G04" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -241,7 +249,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G05" id="G05">
 <div class="group-head">
 <div class="group-number">G05</div>
-<div class="group-main"><h2>算子与 CANN 的工作</h2><p>所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。CANN 的算子库提供这些运算的实现。图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。需要多张卡共同计算时，通信库帮助它们传递数据。</p></div>
+<div class="group-main"><h2>算子与 CANN 的工作</h2><p class="group-cue-count">本段共 8 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>动效</span><button class="play-group" data-group="G05" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -250,8 +258,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G05-01.mp4" data-id="G05-01" data-low="low360/G05-01.mp4" data-poster="thumb/G05-01.jpg" data-preview="preview/G05-01.mp4" data-ultra="low240/G05-01.mp4"><div class="play-stage"><button aria-label="播放G05-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G05-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G05-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G05-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G05-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G05-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>加法、矩阵乘法等具体运算组成算子库</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。CANN 的算子库提供这些运算的实现。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G05-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">所谓算子 指的是</span></li><li class="subtitle-cue" data-cue-id="G05-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">模型里的加法 矩阵乘法等一项项具体运算</span></li><li class="subtitle-cue" data-cue-id="G05-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">CANN 的算子库提供这些运算的实现</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99精确数学动效：逐元素加法与二维矩阵乘法，使用实际教学数值及正确计算结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G05-01.mp4">下载1080p原片</a><button class="play-next" data-group="G05" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -261,8 +269,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G05-02.mp4" data-id="G05-02" data-low="low360/G05-02.mp4" data-poster="thumb/G05-02.jpg" data-preview="preview/G05-02.mp4" data-ultra="low240/G05-02.mp4"><div class="play-stage"><button aria-label="播放G05-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G05-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G05-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G05-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G05-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G05-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>图引擎组织依赖关系，运行时安排执行顺序</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G05-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">图引擎根据运算之间的依赖关系</span></li><li class="subtitle-cue" data-cue-id="G05-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">优化计算流程</span></li><li class="subtitle-cue" data-cue-id="G05-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">运行时负责安排任务执行</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：计算图依赖关系。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G05-02.mp4">下载1080p原片</a><button class="play-next" data-group="G05" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -272,8 +280,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G05-03.mp4" data-id="G05-03" data-low="low360/G05-03.mp4" data-poster="thumb/G05-03.jpg" data-preview="preview/G05-03.mp4" data-ultra="low240/G05-03.mp4"><div class="play-stage"><button aria-label="播放G05-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G05-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G05-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G05-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G05-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G05-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>通信库让多张计算卡之间真正发生数据交换</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">需要多张卡共同计算时，通信库帮助它们传递数据。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G05-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">需要多张卡共同计算时</span></li><li class="subtitle-cue" data-cue-id="G05-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">通信库帮助它们传递数据</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：多卡通信网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G05-03.mp4">下载1080p原片</a><button class="play-next" data-group="G05" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -282,17 +290,17 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G06" id="G06">
 <div class="group-head">
 <div class="group-number">G06</div>
-<div class="group-main"><h2>灵衢与韬定律</h2><p>一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。对 CANN 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。</p></div>
+<div class="group-main"><h2>灵衢与韬定律</h2><p class="group-cue-count">本段共 15 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>4个片段</b><span>三维动效</span><button class="play-group" data-group="G06" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
-<article class="shot" data-group="G06" data-search="g06-01 模型执行由计算步骤和环节协同共同决定 一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。 v99白红三维动态场景 v99重新设计的动态场景：模型跨卡执行链。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。" id="shot-G06-01">
+<article class="shot" data-group="G06" data-search="g06-01 模型执行由计算步骤和环节协同共同决定 一个模型跑得快不快，既取决于每一步计算，也取决于这些环节配合得怎么样。 v99白红三维动态场景 v99重新设计的动态场景：模型跨卡执行链。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。" id="shot-G06-01">
 <div class="shot-head"><span class="shot-id">G06-01</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
 <div class="fast-player" data-hd="clips/G06-01.mp4" data-id="G06-01" data-low="low360/G06-01.mp4" data-poster="thumb/G06-01.jpg" data-preview="preview/G06-01.mp4" data-ultra="low240/G06-01.mp4"><div class="play-stage"><button aria-label="播放G06-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G06-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G06-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G06-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G06-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G06-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>模型执行由计算步骤和环节协同共同决定</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">一个模型跑得快不快，既取决于每一步计算，也取决于这些环节怎样协同。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G06-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">一个模型跑得快不快</span></li><li class="subtitle-cue" data-cue-id="G06-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">既取决于每一步计算</span></li><li class="subtitle-cue" data-cue-id="G06-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">也取决于这些环节配合得怎么样</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：模型跨卡执行链。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G06-01.mp4">下载1080p原片</a><button class="play-next" data-group="G06" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -302,8 +310,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G06-02.mp4" data-id="G06-02" data-low="low360/G06-02.mp4" data-poster="thumb/G06-02.jpg" data-preview="preview/G06-02.mp4" data-ultra="low240/G06-02.mp4"><div class="play-stage"><button aria-label="播放G06-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G06-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G06-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G06-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G06-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G06-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>灵衢总线跨越服务器物理边界连接多个设备</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G06-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">灵衢是一种可扩展至数据中心规模的计算机总线</span></li><li class="subtitle-cue" data-cue-id="G06-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">打破服务器的物理边界</span></li><li class="subtitle-cue" data-cue-id="G06-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">让数据中心的通信 资源管理和功能调用</span></li><li class="subtitle-cue" data-cue-id="G06-02-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">能够像在一台计算机上完成一样</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：灵衢总线空间结构。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G06-02.mp4">下载1080p原片</a><button class="play-next" data-group="G06" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -313,8 +321,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G06-03.mp4" data-id="G06-03" data-low="low360/G06-03.mp4" data-poster="thumb/G06-03.jpg" data-preview="preview/G06-03.mp4" data-ultra="low240/G06-03.mp4"><div class="play-stage"><button aria-label="播放G06-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G06-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G06-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G06-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G06-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G06-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>韬定律的时间缩微从器件逐层展开到系统</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G06-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">华为提出的韬定律</span></li><li class="subtitle-cue" data-cue-id="G06-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">则把 时间缩微 作为提升性能的新方向</span></li><li class="subtitle-cue" data-cue-id="G06-03-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">从器件 电路 芯片到系统</span></li><li class="subtitle-cue" data-cue-id="G06-03-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">逐层缩短计算和通信所需的时间</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>使用韬定律官方Figure 1原图，保留图注；画面不显示τ，旁白只读韬定律。</p></details>
 <div class="shot-actions"><a download="" href="clips/G06-03.mp4">下载1080p原片</a><button class="play-next" data-group="G06" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -324,8 +332,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G06-04.mp4" data-id="G06-04" data-low="low360/G06-04.mp4" data-poster="thumb/G06-04.jpg" data-preview="preview/G06-04.mp4" data-ultra="low240/G06-04.mp4"><div class="play-stage"><button aria-label="播放G06-04" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G06-04.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G06-04.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G06-04.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G06-04.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G06-04.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>系统工程落到开发者能参与的两个具体入口</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">对 CANN 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G06-04-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">对 CANN 开发者来说</span></li><li class="subtitle-cue" data-cue-id="G06-04-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">参与这样的系统工程</span></li><li class="subtitle-cue" data-cue-id="G06-04-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">可以从一个算子开始</span></li><li class="subtitle-cue" data-cue-id="G06-04-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">也可以从多张卡之间的一次数据传递入手</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：代码到模型的软件链路。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G06-04.mp4">下载1080p原片</a><button class="play-next" data-group="G06" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -334,7 +342,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G07" id="G07">
 <div class="group-head">
 <div class="group-number">G07</div>
-<div class="group-main"><h2>从第一个算子开始</h2><p>CANN 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 CANNLab 正式开放。学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？<br/><br/>从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。</p></div>
+<div class="group-main"><h2>从第一个算子开始</h2><p class="group-cue-count">本段共 12 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>4个片段</b><span>实拍＋动效</span><button class="play-group" data-group="G07" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -343,8 +351,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G07-01.mp4" data-id="G07-01" data-low="low360/G07-01.mp4" data-poster="thumb/G07-01.jpg" data-preview="preview/G07-01.mp4" data-ultra="low240/G07-01.mp4"><div class="play-stage"><button aria-label="播放G07-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G07-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G07-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G07-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G07-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G07-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>从CANN开源社区进入真实CANNLab平台</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 CANNLab 正式开放。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G07-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 不仅是一套基础软件</span></li><li class="subtitle-cue" data-cue-id="G07-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">围绕它也形成了一个面向开发者的开源社区</span></li><li class="subtitle-cue" data-cue-id="G07-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">2026 年 2 月</span></li><li class="subtitle-cue" data-cue-id="G07-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">社区的云端开发平台 CANNLab 正式开放</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>先展示开源社区入口，再展示CANNLab真实平台；两段分别取自不同原始录屏。</p></details>
 <div class="shot-actions"><a download="" href="clips/G07-01.mp4">下载1080p原片</a><button class="play-next" data-group="G07" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -354,30 +362,30 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G07-02.mp4" data-id="G07-02" data-low="low360/G07-02.mp4" data-poster="thumb/G07-02.jpg" data-preview="preview/G07-02.mp4" data-ultra="low240/G07-02.mp4"><div class="play-stage"><button aria-label="播放G07-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G07-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G07-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G07-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G07-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G07-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>Ascend C代码中的Sigmoid算子成为画面主角</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G07-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">学生可以直接使用昇腾算力</span></li><li class="subtitle-cue" data-cue-id="G07-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">用 Ascend C 写下第一行代码</span></li><li class="subtitle-cue" data-cue-id="G07-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">动手实现一个具体的算子 例如 Sigmoid</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>前段保留真实Ascend C课程录屏；后段通过数学函数曲线和输入输出变化解释Sigmoid，不冒充设备实测或课程中同一个代码示例。</p></details>
 <div class="shot-actions"><a download="" href="clips/G07-02.mp4">下载1080p原片</a><button class="play-next" data-group="G07" type="button">从本段开始顺序播放</button></div>
 </div>
 </article>
-<article class="shot" data-group="G07" data-search="g07-03 同一组输入分别进入自写算子与参考实现 给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？ v99 数学与机制动效 同一输入进入自写算子与参考实现，分别得到输出a、b，再比较是否一致；不预设测试通过。" id="shot-G07-03">
+<article class="shot" data-group="G07" data-search="g07-03 同一组输入分别进入自写算子与参考实现 给定同一组输入，自己的实现能不能得到与参考实现一致的结果？ v99 数学与机制动效 同一输入进入自写算子与参考实现，分别得到输出a、b，再比较是否一致；不预设测试通过。" id="shot-G07-03">
 <div class="shot-head"><span class="shot-id">G07-03</span><span class="shot-category">V99 数学与机制动效</span><span class="duration">7.0s</span></div>
 <div class="fast-player" data-hd="clips/G07-03.mp4" data-id="G07-03" data-low="low360/G07-03.mp4" data-poster="thumb/G07-03.jpg" data-preview="preview/G07-03.mp4" data-ultra="low240/G07-03.mp4"><div class="play-stage"><button aria-label="播放G07-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G07-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G07-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G07-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G07-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G07-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>同一组输入分别进入自写算子与参考实现</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">给定同一组输入，自己写的算子，能不能算出和参考实现一致的结果？</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G07-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">给定同一组输入</span></li><li class="subtitle-cue" data-cue-id="G07-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">自己的实现能不能得到</span></li><li class="subtitle-cue" data-cue-id="G07-03-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">与参考实现一致的结果</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>同一输入进入自写算子与参考实现，分别得到输出A、B，再比较是否一致；不预设测试通过。</p></details>
 <div class="shot-actions"><a download="" href="clips/G07-03.mp4">下载1080p原片</a><button class="play-next" data-group="G07" type="button">从本段开始顺序播放</button></div>
 </div>
 </article>
-<article class="shot" data-group="G07" data-search="g07-04 第一个算子沿一条连续路径走向优化、比赛和真实模型 从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。 v99白红三维动态场景 v99重新设计的动态场景：开发者工作台与设备验证。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。" id="shot-G07-04">
+<article class="shot" data-group="G07" data-search="g07-04 第一个算子沿一条连续路径走向优化、比赛和真实模型 算对了，还能不能算得更快？接下来，就可以尝试优化实现。 v99白红三维动态场景 v99重新设计的动态场景：开发者工作台与设备验证。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。" id="shot-G07-04">
 <div class="shot-head"><span class="shot-id">G07-04</span><span class="shot-category">V99白红三维动态场景</span><span class="duration">7.0s</span></div>
 <div class="fast-player" data-hd="clips/G07-04.mp4" data-id="G07-04" data-low="low360/G07-04.mp4" data-poster="thumb/G07-04.jpg" data-preview="preview/G07-04.mp4" data-ultra="low240/G07-04.mp4"><div class="play-stage"><button aria-label="播放G07-04" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G07-04.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G07-04.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G07-04.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G07-04.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G07-04.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>第一个算子沿一条连续路径走向优化、比赛和真实模型</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">从第一个算子开始，开发者可以继续挑战性能优化，再把这些经验带到比赛和真实模型中。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G07-04-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">算对了 还能不能算得更快</span></li><li class="subtitle-cue" data-cue-id="G07-04-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">接下来 就可以尝试优化实现</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：开发者工作台与设备验证。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G07-04.mp4">下载1080p原片</a><button class="play-next" data-group="G07" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -386,7 +394,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G08" id="G08">
 <div class="group-head">
 <div class="group-number">G08</div>
-<div class="group-main"><h2>从学习走向挑战赛</h2><p>CANN 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。启航营和高校俱乐部承接课程与交流，CANNJudge 为算子练习提供在线评测。开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。</p></div>
+<div class="group-main"><h2>从学习走向挑战赛</h2><p class="group-cue-count">本段共 6 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>实拍</span><button class="play-group" data-group="G08" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -395,8 +403,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G08-01.mp4" data-id="G08-01" data-low="low360/G08-01.mp4" data-poster="thumb/G08-01.jpg" data-preview="preview/G08-01.mp4" data-ultra="low240/G08-01.mp4"><div class="play-stage"><button aria-label="播放G08-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G08-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G08-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G08-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G08-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G08-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>学、练、赛、证、聘是一条连续培养路径</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G08-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 为开发者提供了丰富的实战场域</span></li><li class="subtitle-cue" data-cue-id="G08-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">贯通 学—练—赛—证—聘 的培养路径</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：学练赛证聘成长路径。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G08-01.mp4">下载1080p原片</a><button class="play-next" data-group="G08" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -406,8 +414,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G08-02.mp4" data-id="G08-02" data-low="low360/G08-02.mp4" data-poster="thumb/G08-02.jpg" data-preview="preview/G08-02.mp4" data-ultra="low240/G08-02.mp4"><div class="play-stage"><button aria-label="播放G08-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G08-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G08-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G08-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G08-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G08-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>启航营课堂与CANNJudge在线评测构成学习现场</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">启航营和高校俱乐部承接课程与交流，CANNJudge 为算子练习提供在线评测。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G08-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">启航营和高校俱乐部承接课程与交流</span></li><li class="subtitle-cue" data-cue-id="G08-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">CANNJudge 为算子练习提供在线评测</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>前段为福州大学CANN启航营导师辅导照片，后段为CANNJudge真实界面录屏。</p></details>
 <div class="shot-actions"><a download="" href="clips/G08-02.mp4">下载1080p原片</a><button class="play-next" data-group="G08" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -417,8 +425,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G08-03.mp4" data-id="G08-03" data-low="low360/G08-03.mp4" data-poster="thumb/G08-03.jpg" data-preview="preview/G08-03.mp4" data-ultra="low240/G08-03.mp4"><div class="play-stage"><button aria-label="播放G08-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G08-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G08-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G08-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G08-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G08-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>开发者带着实现走进挑战赛和工程实训</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G08-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">开发者可以带着自己的实现参加挑战赛</span></li><li class="subtitle-cue" data-cue-id="G08-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">也可以在实训基地参与更完整的工程任务</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：挑战任务工程实训场景。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G08-03.mp4">下载1080p原片</a><button class="play-next" data-group="G08" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -427,7 +435,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G09" id="G09">
 <div class="group-head">
 <div class="group-number">G09</div>
-<div class="group-main"><h2>Kimi 融合算子案例</h2><p>让真实模型成为下一道练习。<br/><br/>2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。模型推理会连续执行许多计算步骤。如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。<br/><br/>这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。</p></div>
+<div class="group-main"><h2>Kimi 融合算子案例</h2><p class="group-cue-count">本段共 22 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>7个片段</b><span>三维动效</span><button class="play-group" data-group="G09" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -436,8 +444,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-01.mp4" data-id="G09-01" data-low="low360/G09-01.mp4" data-poster="thumb/G09-01.jpg" data-preview="preview/G09-01.mp4" data-ultra="low240/G09-01.mp4"><div class="play-stage"><button aria-label="播放G09-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>从单个算子练习自然进入真实模型计算图</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">让真实模型成为下一道练习。</p>
+<div class="voice-label">对应旁白 / 1 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">让真实模型成为下一道练习</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：计算图节点激活。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-01.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -447,8 +455,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-02.mp4" data-id="G09-02" data-low="low360/G09-02.mp4" data-poster="thumb/G09-02.jpg" data-preview="preview/G09-02.mp4" data-ultra="low240/G09-02.mp4"><div class="play-stage"><button aria-label="播放G09-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>真实Kimi K3公开样例呈现950PR/950DT与MegaKDA支持关系</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">2026 年 10 月 Kimi K3</span></li><li class="subtitle-cue" data-cue-id="G09-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">在昇腾 950PR 950DT 系列上的推理</span></li><li class="subtitle-cue" data-cue-id="G09-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">新增了对 MegaKDA 融合算子的支持</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>真实公开样例/配置页面；不将仓库录屏说成模型运行录像。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-02.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -458,8 +466,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-03.mp4" data-id="G09-03" data-low="low360/G09-03.mp4" data-poster="thumb/G09-03.jpg" data-preview="preview/G09-03.mp4" data-ultra="low240/G09-03.mp4"><div class="play-stage"><button aria-label="播放G09-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>模型推理由多个计算步骤连续组成</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">模型推理会连续执行许多计算步骤。</p>
+<div class="voice-label">对应旁白 / 1 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">模型推理会连续执行许多计算步骤</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：矩阵算子计算流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-03.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -469,8 +477,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-04.mp4" data-id="G09-04" data-low="low360/G09-04.mp4" data-poster="thumb/G09-04.jpg" data-preview="preview/G09-04.mp4" data-ultra="low240/G09-04.mp4"><div class="play-stage"><button aria-label="播放G09-04" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-04.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-04.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-04.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-04.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-04.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>中间张量在多个算子之间反复读写和传递</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-04-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">如果这些步骤分别由多个算子完成</span></li><li class="subtitle-cue" data-cue-id="G09-04-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">中间张量就可能需要在算子之间反复读写</span></li><li class="subtitle-cue" data-cue-id="G09-04-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">并带来额外调度开销</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：张量读写与传递。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-04.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -480,8 +488,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-05.mp4" data-id="G09-05" data-low="low360/G09-05.mp4" data-poster="thumb/G09-05.jpg" data-preview="preview/G09-05.mp4" data-ultra="low240/G09-05.mp4"><div class="play-stage"><button aria-label="播放G09-05" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-05.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-05.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-05.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-05.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-05.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>多个相邻计算节点合并为一个融合算子</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-05-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">算子融合 就是把适合衔接的计算</span></li><li class="subtitle-cue" data-cue-id="G09-05-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">放进同一个融合算子中执行</span></li><li class="subtitle-cue" data-cue-id="G09-05-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">从而减少这部分中间数据搬运和调度开销</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：融合算子连续执行。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-05.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -491,8 +499,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-06.mp4" data-id="G09-06" data-low="low360/G09-06.mp4" data-poster="thumb/G09-06.jpg" data-preview="preview/G09-06.mp4" data-ultra="low240/G09-06.mp4"><div class="play-stage"><button aria-label="播放G09-06" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-06.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-06.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-06.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-06.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-06.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>Prefill与Decode两条路径分别对应FlashKDA和MegaKDA/ReplaySSM</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。</p>
+<div class="voice-label">对应旁白 / 6 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-06-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">这份 Kimi K3 样例的默认配置中</span></li><li class="subtitle-cue" data-cue-id="G09-06-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">Prefill 输入处理阶段</span></li><li class="subtitle-cue" data-cue-id="G09-06-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">使用 FlashKDA 融合算子</span></li><li class="subtitle-cue" data-cue-id="G09-06-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">Decode 逐 token 生成阶段</span></li><li class="subtitle-cue" data-cue-id="G09-06-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">默认启用 MegaKDA</span></li><li class="subtitle-cue" data-cue-id="G09-06-06"><span aria-hidden="true" class="cue-number">06</span><span class="cue-text">并结合 ReplaySSM 管理推测解码中的状态回放</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>依据当前旁白中的公开样例默认配置，明确Prefill/FlashKDA、Decode/MegaKDA以及ReplaySSM状态回放关系；为配置示意，不代表内部硬件拓扑。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-06.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -502,8 +510,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G09-07.mp4" data-id="G09-07" data-low="low360/G09-07.mp4" data-poster="thumb/G09-07.jpg" data-preview="preview/G09-07.mp4" data-ultra="low240/G09-07.mp4"><div class="play-stage"><button aria-label="播放G09-07" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G09-07.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G09-07.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G09-07.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G09-07.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G09-07.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>开发者从公开样例中对照融合算子替代的原步骤</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。</p>
+<div class="voice-label">对应旁白 / 5 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G09-07-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">有了这份公开样例</span></li><li class="subtitle-cue" data-cue-id="G09-07-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">开发者就能在真实模型里验证一个问题</span></li><li class="subtitle-cue" data-cue-id="G09-07-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">找到一处融合算子 对照它替代的几步计算</span></li><li class="subtitle-cue" data-cue-id="G09-07-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">看看哪些中间结果原本要反复读写</span></li><li class="subtitle-cue" data-cue-id="G09-07-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">融合后又省去了哪些搬运</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>分步执行与融合执行的动态对照：活动算子逐步点亮，中间张量写入和读取路径可见；融合算子逐步接管。通用机制示例，不虚构Kimi实测结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G09-07.mp4">下载1080p原片</a><button class="play-next" data-group="G09" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -512,7 +520,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G10" id="G10">
 <div class="group-head">
 <div class="group-number">G10</div>
-<div class="group-main"><h2>怎样参与代码贡献</h2><p>从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。你可以在仓库里提交问题报告，也就是 Issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。</p></div>
+<div class="group-main"><h2>怎样参与代码贡献</h2><p class="group-cue-count">本段共 8 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>动效</span><button class="play-group" data-group="G10" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -521,8 +529,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G10-01.mp4" data-id="G10-01" data-low="low360/G10-01.mp4" data-poster="thumb/G10-01.jpg" data-preview="preview/G10-01.mp4" data-ultra="low240/G10-01.mp4"><div class="play-stage"><button aria-label="播放G10-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G10-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G10-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G10-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G10-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G10-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>开发者发现一个具体问题，复现成为贡献的起点</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G10-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">从 我能复现 到 我能贡献</span></li><li class="subtitle-cue" data-cue-id="G10-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">就从开发者发现的一个具体问题开始</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>真实Recipes Issue #622复现记录；不暗示它与后续PyPTO PR为同一事件。</p></details>
 <div class="shot-actions"><a download="" href="clips/G10-01.mp4">下载1080p原片</a><button class="play-next" data-group="G10" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -532,8 +540,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G10-02.mp4" data-id="G10-02" data-low="low360/G10-02.mp4" data-poster="thumb/G10-02.jpg" data-preview="preview/G10-02.mp4" data-ultra="low240/G10-02.mp4"><div class="play-stage"><button aria-label="播放G10-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G10-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G10-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G10-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G10-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G10-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>Issue中的环境、操作步骤和现象进入代码修改流程</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">你可以在仓库里提交问题报告，也就是 Issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G10-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">你可以在仓库里提交问题报告 也就是 Issue</span></li><li class="subtitle-cue" data-cue-id="G10-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">写清使用环境 操作步骤和出现的现象</span></li><li class="subtitle-cue" data-cue-id="G10-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">找到解决办法后 再提交代码修改</span></li><li class="subtitle-cue" data-cue-id="G10-02-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">发起合入请求</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：Issue到Merge贡献流程。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G10-02.mp4">下载1080p原片</a><button class="play-next" data-group="G10" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -543,8 +551,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G10-03.mp4" data-id="G10-03" data-low="low360/G10-03.mp4" data-poster="thumb/G10-03.jpg" data-preview="preview/G10-03.mp4" data-ultra="low240/G10-03.mp4"><div class="play-stage"><button aria-label="播放G10-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G10-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G10-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G10-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G10-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G10-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>维护者讨论、测试和评审后决定是否合入</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G10-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">维护者通过讨论 测试和评审</span></li><li class="subtitle-cue" data-cue-id="G10-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">判断这份修改是否适合进入项目</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：代码评审与合入闸门。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G10-03.mp4">下载1080p原片</a><button class="play-next" data-group="G10" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -553,7 +561,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G11" id="G11">
 <div class="group-head">
 <div class="group-number">G11</div>
-<div class="group-main"><h2>PyPTO 编译优化案例</h2><p>PyPTO 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 SplitReshape 的编译 Pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。</p></div>
+<div class="group-main"><h2>PyPTO 编译优化案例</h2><p class="group-cue-count">本段共 11 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>动效</span><button class="play-group" data-group="G11" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -562,8 +570,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G11-01.mp4" data-id="G11-01" data-low="low360/G11-01.mp4" data-poster="thumb/G11-01.jpg" data-preview="preview/G11-01.mp4" data-ultra="low240/G11-01.mp4"><div class="play-stage"><button aria-label="播放G11-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G11-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G11-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G11-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G11-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G11-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>PyPTO公开基准记录同一测试图上的SplitReshape优化</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">PyPTO 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 SplitReshape 的编译 Pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。</p>
+<div class="voice-label">对应旁白 / 6 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G11-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">PyPTO 算子开发项目的一份公开编译测试</span></li><li class="subtitle-cue" data-cue-id="G11-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">记录了这样一次改进</span></li><li class="subtitle-cue" data-cue-id="G11-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">在同一张包含 341,010 个算子的测试图上</span></li><li class="subtitle-cue" data-cue-id="G11-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">开发者优化了名为 SplitReshape 的编译 Pass</span></li><li class="subtitle-cue" data-cue-id="G11-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">使它的平均耗时从二百零五点四三秒</span></li><li class="subtitle-cue" data-cue-id="G11-01-06"><span aria-hidden="true" class="cue-number">06</span><span class="cue-text">降到一点三八秒</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>公开PR性能表；保留同一341,010算子测试图与原始条件。</p></details>
 <div class="shot-actions"><a download="" href="clips/G11-01.mp4">下载1080p原片</a><button class="play-next" data-group="G11" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -573,8 +581,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G11-02.mp4" data-id="G11-02" data-low="low360/G11-02.mp4" data-poster="thumb/G11-02.jpg" data-preview="preview/G11-02.mp4" data-ultra="low240/G11-02.mp4"><div class="play-stage"><button aria-label="播放G11-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G11-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G11-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G11-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G11-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G11-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>真实代码差异说明SplitReshape改动发生在哪里</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G11-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">代码改了哪里 测试结果怎样</span></li><li class="subtitle-cue" data-cue-id="G11-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">怎样完成评审和合入</span></li><li class="subtitle-cue" data-cue-id="G11-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">都能沿着公开记录查看</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>PyPTO PR #3931代码差异记录，不声称本地重新执行。</p></details>
 <div class="shot-actions"><a download="" href="clips/G11-02.mp4">下载1080p原片</a><button class="play-next" data-group="G11" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -584,8 +592,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G11-03.mp4" data-id="G11-03" data-low="low360/G11-03.mp4" data-poster="thumb/G11-03.jpg" data-preview="preview/G11-03.mp4" data-ultra="low240/G11-03.mp4"><div class="play-stage"><button aria-label="播放G11-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G11-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G11-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G11-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G11-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G11-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>局部改进通过公开评审合入，成为可复用成果</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G11-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">一次局部改进 就这样进入公共代码</span></li><li class="subtitle-cue" data-cue-id="G11-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">成为其他开发者可以继续使用的成果</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>PyPTO PR #3931公开评审与合入记录。</p></details>
 <div class="shot-actions"><a download="" href="clips/G11-03.mp4">下载1080p原片</a><button class="play-next" data-group="G11" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -594,7 +602,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G12" id="G12">
 <div class="group-head">
 <div class="group-number">G12</div>
-<div class="group-main"><h2>社区里的持续协作</h2><p>除了单次修改，社区也有围绕同一方向持续开展的协作。Recipes 工作组完善模型实践样例，ops-transformer 工作组共建 Transformer 模型相关的算子。开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。</p></div>
+<div class="group-main"><h2>社区里的持续协作</h2><p class="group-cue-count">本段共 7 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>2个片段</b><span>实拍</span><button class="play-group" data-group="G12" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -603,8 +611,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G12-01.mp4" data-id="G12-01" data-low="low360/G12-01.mp4" data-poster="thumb/G12-01.jpg" data-preview="preview/G12-01.mp4" data-ultra="low240/G12-01.mp4"><div class="play-stage"><button aria-label="播放G12-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G12-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G12-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G12-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G12-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G12-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>Recipes与ops-transformer围绕不同方向持续协作</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">除了单次修改，社区也有围绕同一方向持续开展的协作。Recipes 工作组完善模型实践样例，ops-transformer 工作组共建 Transformer 模型相关的算子。</p>
+<div class="voice-label">对应旁白 / 5 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G12-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">除了单次修改</span></li><li class="subtitle-cue" data-cue-id="G12-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">社区也有围绕同一方向持续开展的协作</span></li><li class="subtitle-cue" data-cue-id="G12-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">Recipes 工作组完善模型实践样例</span></li><li class="subtitle-cue" data-cue-id="G12-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">ops-transformer 工作组</span></li><li class="subtitle-cue" data-cue-id="G12-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">共建 Transformer 模型相关的算子</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>分别展示Recipes与ops-transformer工作组页面，不重复同一来源。</p></details>
 <div class="shot-actions"><a download="" href="clips/G12-01.mp4">下载1080p原片</a><button class="play-next" data-group="G12" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -614,8 +622,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G12-02.mp4" data-id="G12-02" data-low="low360/G12-02.mp4" data-poster="thumb/G12-02.jpg" data-preview="preview/G12-02.mp4" data-ultra="low240/G12-02.mp4"><div class="play-stage"><button aria-label="播放G12-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G12-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G12-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G12-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G12-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G12-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>开发者从议题和公开讨论中找到可参与任务</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G12-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">开发者可以先阅读已有议题 参与公开讨论</span></li><li class="subtitle-cue" data-cue-id="G12-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">再认领与自己经验相符的任务</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>ops-transformer公开议题与路线图入口，不暗示未发生的协作结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G12-02.mp4">下载1080p原片</a><button class="play-next" data-group="G12" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -624,7 +632,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G13" id="G13">
 <div class="group-head">
 <div class="group-number">G13</div>
-<div class="group-main"><h2>行业需求如何进入社区</h2><p>当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 CANN 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 SIG。CANN 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 SIG。行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。</p></div>
+<div class="group-main"><h2>行业需求如何进入社区</h2><p class="group-cue-count">本段共 10 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>实拍＋动效</span><button class="play-group" data-group="G13" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -633,8 +641,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G13-01.mp4" data-id="G13-01" data-low="low360/G13-01.mp4" data-poster="thumb/G13-01.jpg" data-preview="preview/G13-01.mp4" data-ultra="low240/G13-01.mp4"><div class="play-stage"><button aria-label="播放G13-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G13-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G13-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G13-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G13-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G13-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>行业问题通过SIG组织进入CANN开发者社区</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 CANN 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 SIG。</p>
+<div class="voice-label">对应旁白 / 5 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G13-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">当技术能力进入真实产业问题</span></li><li class="subtitle-cue" data-cue-id="G13-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">谁来把行业需求带给开发者</span></li><li class="subtitle-cue" data-cue-id="G13-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">在 CANN 社区</span></li><li class="subtitle-cue" data-cue-id="G13-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">行业专家和开发者围绕共同的问题</span></li><li class="subtitle-cue" data-cue-id="G13-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">组成特别兴趣小组 简称 SIG</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>CANN官方智能交通SIG目录/README录屏，不展示未经核实的SIG总数。</p></details>
 <div class="shot-actions"><a download="" href="clips/G13-01.mp4">下载1080p原片</a><button class="play-next" data-group="G13" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -644,8 +652,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G13-02.mp4" data-id="G13-02" data-low="low360/G13-02.mp4" data-poster="thumb/G13-02.jpg" data-preview="preview/G13-02.mp4" data-ultra="low240/G13-02.mp4"><div class="play-stage"><button aria-label="播放G13-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G13-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G13-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G13-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G13-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G13-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>五个行业领域围绕同一个社区节点展开</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 SIG。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G13-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 社区已经建立面向</span></li><li class="subtitle-cue" data-cue-id="G13-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">智能交通系统 电力工程 具身智能</span></li><li class="subtitle-cue" data-cue-id="G13-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">材料化工和油气工程等领域的 SIG</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业节点协作网络。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G13-02.mp4">下载1080p原片</a><button class="play-next" data-group="G13" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -655,8 +663,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G13-03.mp4" data-id="G13-03" data-low="low360/G13-03.mp4" data-poster="thumb/G13-03.jpg" data-preview="preview/G13-03.mp4" data-ultra="low240/G13-03.mp4"><div class="play-stage"><button aria-label="播放G13-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G13-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G13-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G13-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G13-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G13-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>行业专家把现场问题转化为算子、工具和应用样例</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G13-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">行业专家把现场的问题带进来</span></li><li class="subtitle-cue" data-cue-id="G13-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">和开发者一起把需求转化为算子 工具和应用样例</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：行业需求到工具转化。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G13-03.mp4">下载1080p原片</a><button class="play-next" data-group="G13" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -665,7 +673,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G14" id="G14">
 <div class="group-head">
 <div class="group-number">G14</div>
-<div class="group-main"><h2>智慧交通案例</h2><p>拿智慧交通来说。一张高速事故工单，记录了现场发生的事。智能交通 SIG 开源的 TRIP 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。</p></div>
+<div class="group-main"><h2>智慧交通案例</h2><p class="group-cue-count">本段共 6 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>2个片段</b><span>动效</span><button class="play-group" data-group="G14" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -674,8 +682,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G14-01.mp4" data-id="G14-01" data-low="low360/G14-01.mp4" data-poster="thumb/G14-01.jpg" data-preview="preview/G14-01.mp4" data-ultra="low240/G14-01.mp4"><div class="play-stage"><button aria-label="播放G14-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G14-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G14-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G14-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G14-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G14-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>智慧交通从一张高速事故工单开始</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">拿智慧交通来说。一张高速事故工单，记录了现场发生的事。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G14-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">拿智慧交通来说</span></li><li class="subtitle-cue" data-cue-id="G14-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">一张高速事故工单 记录了现场发生的事</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>TRIP公开项目文档/教程，不代表本地执行了真实交通模型。</p></details>
 <div class="shot-actions"><a download="" href="clips/G14-01.mp4">下载1080p原片</a><button class="play-next" data-group="G14" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -685,8 +693,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G14-02.mp4" data-id="G14-02" data-low="low360/G14-02.mp4" data-poster="thumb/G14-02.jpg" data-preview="preview/G14-02.mp4" data-ultra="low240/G14-02.mp4"><div class="play-stage"><button aria-label="播放G14-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G14-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G14-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G14-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G14-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G14-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>TRIP提取位置和车道占用，再形成风险与处置建议</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">智能交通 SIG 开源的 TRIP 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G14-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">智能交通 SIG 开源的 TRIP 项目</span></li><li class="subtitle-cue" data-cue-id="G14-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">能从工单里提取事故位置和车道占用情况</span></li><li class="subtitle-cue" data-cue-id="G14-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">给出风险等级和判断依据</span></li><li class="subtitle-cue" data-cue-id="G14-02-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">再按部门列出处置建议</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>事故工单信息提取、位置映射与风险处置建议的机制示意。</p></details>
 <div class="shot-actions"><a download="" href="clips/G14-02.mp4">下载1080p原片</a><button class="play-next" data-group="G14" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -695,7 +703,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G15" id="G15">
 <div class="group-head">
 <div class="group-number">G15</div>
-<div class="group-main"><h2>多卡通信案例</h2><p>一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 ASC-COMM 通信编程库，DeepSeek 团队开发了 DeepEP 通信库。DeepEP 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。</p></div>
+<div class="group-main"><h2>多卡通信案例</h2><p class="group-cue-count">本段共 12 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>3个片段</b><span>实拍＋动效</span><button class="play-group" data-group="G15" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -704,8 +712,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G15-01.mp4" data-id="G15-01" data-low="low360/G15-01.mp4" data-poster="thumb/G15-01.jpg" data-preview="preview/G15-01.mp4" data-ultra="low240/G15-01.mp4"><div class="play-stage"><button aria-label="播放G15-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G15-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G15-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G15-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G15-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G15-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>ASC-COMM与DeepEP分别进入多卡通信链路</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 ASC-COMM 通信编程库，DeepSeek 团队开发了 DeepEP 通信库。</p>
+<div class="voice-label">对应旁白 / 6 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G15-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">一个团队解决的技术问题</span></li><li class="subtitle-cue" data-cue-id="G15-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">怎样成为更多团队用得上的成果</span></li><li class="subtitle-cue" data-cue-id="G15-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">当我们再回看超节点</span></li><li class="subtitle-cue" data-cue-id="G15-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">为了让分布在多张卡上的模型高效交换数据</span></li><li class="subtitle-cue" data-cue-id="G15-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">昇腾提供了 ASC-COMM 通信编程库</span></li><li class="subtitle-cue" data-cue-id="G15-01-06"><span aria-hidden="true" class="cue-number">06</span><span class="cue-text">DeepSeek 团队开发了 DeepEP 通信库</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>前段为ASC-COMM官方资料，后段为DeepEP公开部署文档，来源分别标注。</p></details>
 <div class="shot-actions"><a download="" href="clips/G15-01.mp4">下载1080p原片</a><button class="play-next" data-group="G15" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -715,8 +723,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G15-02.mp4" data-id="G15-02" data-low="low360/G15-02.mp4" data-poster="thumb/G15-02.jpg" data-preview="preview/G15-02.mp4" data-ultra="low240/G15-02.mp4"><div class="play-stage"><button aria-label="播放G15-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G15-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G15-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G15-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G15-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G15-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>DeepEP把数据分发到多卡并汇总结果，性能数字绑定测试条件</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">DeepEP 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G15-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">DeepEP 让多张卡之间的</span></li><li class="subtitle-cue" data-cue-id="G15-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">数据分发和结果汇总更高效</span></li><li class="subtitle-cue" data-cue-id="G15-02-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">在这次超节点测试中</span></li><li class="subtitle-cue" data-cue-id="G15-02-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">两项操作的实测通信带宽都接近了硬件上限</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>先展示Dispatch/Combine通信机制，再保留原公开EP8性能证据；带宽数字只适用于原测试条件，不外推至EP128。</p></details>
 <div class="shot-actions"><a download="" href="clips/G15-02.mp4">下载1080p原片</a><button class="play-next" data-group="G15" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -726,8 +734,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G15-03.mp4" data-id="G15-03" data-low="low360/G15-03.mp4" data-poster="thumb/G15-03.jpg" data-preview="preview/G15-03.mp4" data-ultra="low240/G15-03.mp4"><div class="play-stage"><button aria-label="播放G15-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G15-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G15-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G15-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G15-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G15-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>从超节点到单卡都能找到公开部署指南</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G15-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">如今 从超节点到单卡</span></li><li class="subtitle-cue" data-cue-id="G15-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">开发者都可以在 CANN 社区找到公开的部署指南</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>DeepEP公开安装与部署指南，不重复性能表画面。</p></details>
 <div class="shot-actions"><a download="" href="clips/G15-03.mp4">下载1080p原片</a><button class="play-next" data-group="G15" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -736,7 +744,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G16" id="G16">
 <div class="group-head">
 <div class="group-number">G16</div>
-<div class="group-main"><h2>QQ 音乐案例</h2><p>从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。</p></div>
+<div class="group-main"><h2>QQ 音乐案例</h2><p class="group-cue-count">本段共 5 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>1个片段</b><span>动效</span><button class="play-group" data-group="G16" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -745,8 +753,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G16-01.mp4" data-id="G16-01" data-low="low360/G16-01.mp4" data-poster="thumb/G16-01.jpg" data-preview="preview/G16-01.mp4" data-ultra="low240/G16-01.mp4"><div class="play-stage"><button aria-label="播放G16-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G16-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G16-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G16-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G16-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G16-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>鸿蒙设备上的QQ音乐人声与伴奏分离，BandNorm对应公开算子实践</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。</p>
+<div class="voice-label">对应旁白 / 5 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G16-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">从超节点到手中的鸿蒙设备</span></li><li class="subtitle-cue" data-cue-id="G16-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">CANN 的算子也用在了</span></li><li class="subtitle-cue" data-cue-id="G16-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">QQ 音乐的人声与伴奏分离中</span></li><li class="subtitle-cue" data-cue-id="G16-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">这项实践里的 BandNorm 算子</span></li><li class="subtitle-cue" data-cue-id="G16-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">已经在社区开源</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>先用波形演绎人声/伴奏分离，再展示BandNorm公开文档；不伪造QQ音乐App界面。</p></details>
 <div class="shot-actions"><a download="" href="clips/G16-01.mp4">下载1080p原片</a><button class="play-next" data-group="G16" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -755,7 +763,7 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <section class="group" data-group-section="G17" id="G17">
 <div class="group-head">
 <div class="group-number">G17</div>
-<div class="group-main"><h2>总结与收尾</h2><p>从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 CANN 汇聚成开放的实践。当这些成果成为下一批开发者的起点，下一次 AI 的革新，又会从谁的手中开始？<br/><br/>国产算力的价值，最终要在千行百业中实现。CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。<br/><br/>CANN 赋能千行百业。</p></div>
+<div class="group-main"><h2>总结与收尾</h2><p class="group-cue-count">本段共 17 条字幕，按下方镜头依次阅读。</p></div>
 <div class="group-meta"><b>6个片段</b><span>实拍＋品牌片尾</span><button class="play-group" data-group="G17" type="button">连续播放本段</button></div>
 </div>
 <div class="shot-grid">
@@ -764,8 +772,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-01.mp4" data-id="G17-01" data-low="low360/G17-01.mp4" data-poster="thumb/G17-01.jpg" data-preview="preview/G17-01.mp4" data-ultra="low240/G17-01.mp4"><div class="play-stage"><button aria-label="播放G17-01" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-01.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-01.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-01.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-01.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-01.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>交通研判、多卡通信和音乐分离三类实践汇聚到CANN</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 CANN 汇聚成开放的实践。</p>
+<div class="voice-label">对应旁白 / 5 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-01-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">从高速公路上的事故研判</span></li><li class="subtitle-cue" data-cue-id="G17-01-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">到超节点间的数据传输</span></li><li class="subtitle-cue" data-cue-id="G17-01-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">再到手机里的一首歌</span></li><li class="subtitle-cue" data-cue-id="G17-01-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">越来越多行业的问题</span></li><li class="subtitle-cue" data-cue-id="G17-01-05"><span aria-hidden="true" class="cue-number">05</span><span class="cue-text">正在 CANN 汇聚成开放的实践</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：多领域实践汇聚。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-01.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -775,8 +783,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-02.mp4" data-id="G17-02" data-low="low360/G17-02.mp4" data-poster="thumb/G17-02.jpg" data-preview="preview/G17-02.mp4" data-ultra="low240/G17-02.mp4"><div class="play-stage"><button aria-label="播放G17-02" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-02.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-02.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-02.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-02.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-02.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>问题最终落到下一位开发者身上</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">当这些成果成为下一批开发者的起点，下一次 AI 的革新，又会从谁的手中开始？</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-02-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">当这些成果成为下一批开发者的起点</span></li><li class="subtitle-cue" data-cue-id="G17-02-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">下一次 AI 的革新 又会从谁的手中开始</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>使用前已选定的开发者社区蒙太奇，不将其标注为具体课堂或挑战赛。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-02.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -786,8 +794,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-03.mp4" data-id="G17-03" data-low="low360/G17-03.mp4" data-poster="thumb/G17-03.jpg" data-preview="preview/G17-03.mp4" data-ultra="low240/G17-03.mp4"><div class="play-stage"><button aria-label="播放G17-03" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-03.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-03.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-03.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-03.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-03.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>国产算力的价值落到真实行业问题和应用空间</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">国产算力的价值，最终要在千行百业中实现。</p>
+<div class="voice-label">对应旁白 / 2 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-03-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">国产算力的价值</span></li><li class="subtitle-cue" data-cue-id="G17-03-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">最终要在千行百业中实现</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：产业场景与开放生态。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-03.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -797,8 +805,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-04.mp4" data-id="G17-04" data-low="low360/G17-04.mp4" data-poster="thumb/G17-04.jpg" data-preview="preview/G17-04.mp4" data-ultra="low240/G17-04.mp4"><div class="play-stage"><button aria-label="播放G17-04" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-04.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-04.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-04.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-04.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-04.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>算子、模型部署与开发者社群组成开放技术链条</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。</p>
+<div class="voice-label">对应旁白 / 3 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-04-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 开放从算子到模型部署的技术链条</span></li><li class="subtitle-cue" data-cue-id="G17-04-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">从开源生态到整个开发者社群共建</span></li><li class="subtitle-cue" data-cue-id="G17-04-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">让一个团队的突破 成为更多行业可以复用的成果</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：软件架构层级。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-04.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -808,8 +816,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-05.mp4" data-id="G17-05" data-low="low360/G17-05.mp4" data-poster="thumb/G17-05.jpg" data-preview="preview/G17-05.mp4" data-ultra="low240/G17-05.mp4"><div class="play-stage"><button aria-label="播放G17-05" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-05.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-05.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-05.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-05.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-05.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>更多行业参与建设底座，下一代开发者从社区走出</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。</p>
+<div class="voice-label">对应旁白 / 4 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-05-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">当越来越多行业都能参与建设这套算力底座</span></li><li class="subtitle-cue" data-cue-id="G17-05-02"><span aria-hidden="true" class="cue-number">02</span><span class="cue-text">国产算力的下一步 也将由千行百业共同推动</span></li><li class="subtitle-cue" data-cue-id="G17-05-03"><span aria-hidden="true" class="cue-number">03</span><span class="cue-text">下一代 AI 开发者</span></li><li class="subtitle-cue" data-cue-id="G17-05-04"><span aria-hidden="true" class="cue-number">04</span><span class="cue-text">或许就从 CANN 开源社区走出来</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>V99重新设计的动态场景：开发者社区协作空间。使用白、银、红统一材质，独立镜头运动和连续动作；属于机制/概念示意，不代表未经核验的实际部署或性能结果。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-05.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
@@ -819,8 +827,8 @@ footer{border-top:1px solid #dce1e4;margin-top:38px;padding-top:15px;display:fle
 <div class="fast-player" data-hd="clips/G17-06.mp4" data-id="G17-06" data-low="low360/G17-06.mp4" data-poster="thumb/G17-06.jpg" data-preview="preview/G17-06.mp4" data-ultra="low240/G17-06.mp4"><div class="play-stage"><button aria-label="播放G17-06" class="play-cover" type="button"><img alt="视频画面预览" decoding="async" loading="lazy" src="thumb/G17-06.jpg"/><span aria-hidden="true" class="play-symbol">▶</span><span class="play-caption">点击播放</span></button></div><div aria-live="polite" class="play-status" role="status">默认360p · 点击播放；卡顿可切240p</div><div class="play-fallbacks"><a href="low240/G17-06.mp4" rel="noopener" target="_blank">240p 极速</a><a href="low360/G17-06.mp4" rel="noopener" target="_blank">360p 直接打开</a><a href="preview/G17-06.mp4" rel="noopener" target="_blank">720p 高清</a><a href="clips/G17-06.mp4" rel="noopener" target="_blank">1080p 原片</a></div></div>
 <div class="shot-body">
 <h3>CANN品牌标识在算力与行业网络汇聚后收尾</h3>
-<div class="voice-label">对应旁白</div>
-<p class="voice">CANN 赋能千行百业。</p>
+<div class="voice-label">对应旁白 / 1 条字幕</div><ol aria-label="本镜字幕顺序" class="subtitle-cues"><li class="subtitle-cue" data-cue-id="G17-06-01"><span aria-hidden="true" class="cue-number">01</span><span class="cue-text">CANN 赋能千行百业</span></li></ol>
+
 <details class="shot-note"><summary>素材与画面说明</summary><p>使用原始CANN标识；不擅自标注官方出品或官方发布。</p></details>
 <div class="shot-actions"><a download="" href="clips/G17-06.mp4">下载1080p原片</a><button class="play-next" data-group="G17" type="button">从本段开始顺序播放</button></div>
 </div>
