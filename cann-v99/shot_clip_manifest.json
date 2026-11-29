@@ -4,12 +4,12 @@
     "group": "G01",
     "title": "一张计算卡逐步展开为完整超节点",
     "voice": "从一张计算卡，到一整套超节点，算力不断汇聚。",
-    "category": "新版白红机制动效",
-    "note": "芯片特写拉远至计算卡阵列，展示算力汇聚的尺度变化。",
-    "duration_s": 6.967,
+    "category": "白红品牌与硬件动效",
+    "note": "同一组机柜模块显色、聚合为品牌字形；延续算力汇聚。",
+    "duration_s": 5.5,
     "file": "clips/G01-01.mp4",
-    "bytes": 3361284,
-    "visual_version": "V100",
+    "bytes": 2577410,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G01-01-01",
@@ -28,12 +28,12 @@
     "group": "G01",
     "title": "超节点成为中心，算力向行业应用延伸",
     "voice": "怎样让这些算力协同起来，真正服务千行百业？",
-    "category": "新版白红机制动效",
-    "note": "沿横向产业空间逐步展开交通、电力、具身智能、材料与油气概念场景。",
-    "duration_s": 6.967,
+    "category": "真实展陈／混剪",
+    "note": "用大会原片三个不同语义景别替换原图标墙；由算力/数字化展陈到产业展示，关键词接力。",
+    "duration_s": 4.867,
     "file": "clips/G01-02.mp4",
-    "bytes": 812269,
-    "visual_version": "V100",
+    "bytes": 2235227,
+    "visual_version": "V103",
     "subtitle_cues": [
       {
         "id": "G01-02-01",
@@ -52,11 +52,11 @@
     "group": "G01",
     "title": "硬件互联与软件优化在同一画面中建立关系",
     "voice": "这既需要硬件互联，也离不开开发者对算子和通信实现的持续优化。",
-    "category": "真实活动实拍",
-    "note": "上海CANN开发者Meetup讲者/活动现场，不作为采访证言。",
-    "duration_s": 6.0,
+    "category": "真实展陈／混剪",
+    "note": "硬件实物→开发者→代码现场，用真实画面说明硬件与软件协同，避免整镜只拍讲者。",
+    "duration_s": 6.867,
     "file": "clips/G01-03.mp4",
-    "bytes": 1887256,
+    "bytes": 2788548,
     "subtitle_cues": [
       {
         "id": "G01-03-01",
@@ -68,18 +68,19 @@
         "text": "也离不开开发者对算子和通信实现的持续优化。",
         "display": "也离不开开发者对算子和通信实现的持续优化"
       }
-    ]
+    ],
+    "visual_version": "V103"
   },
   {
     "id": "G02-01",
     "group": "G02",
     "title": "真实昇腾950超节点满幅出现",
     "voice": "比如这台昇腾 950 超节点，通过高速互联，把许多计算卡连接起来，共同处理大型模型的计算任务。",
-    "category": "真实素材＋新版机制动效",
-    "note": "保留原950真实设备片段，后接大幅多卡协作示意。",
-    "duration_s": 5.4,
+    "category": "真实设备＋机制动效",
+    "note": "真实950展台三镜头，共3.4秒，再接多卡协作示意；非实际拓扑。",
+    "duration_s": 9.967,
     "file": "clips/G02-01.mp4",
-    "bytes": 1089627,
+    "bytes": 2379376,
     "subtitle_cues": [
       {
         "id": "G02-01-01",
@@ -97,7 +98,7 @@
         "display": "共同处理大型模型的计算任务"
       }
     ],
-    "visual_version": "V100"
+    "visual_version": "V103"
   },
   {
     "id": "G02-02",
@@ -106,10 +107,10 @@
     "voice": "要让这些卡配合好，软件还要安排每张卡做什么、数据怎样传递。",
     "category": "新版白红机制动效",
     "note": "计算卡阵列与任务数据路径，突出软件调度的协同关系。",
-    "duration_s": 6.967,
+    "duration_s": 6.567,
     "file": "clips/G02-02.mp4",
-    "bytes": 1158910,
-    "visual_version": "V100",
+    "bytes": 1070180,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G02-02-01",
@@ -130,9 +131,9 @@
     "voice": "宏大的算力底座由无数这样的具体工作构成。今天，已经有开发者在社区里改进这些代码。",
     "category": "真实活动实拍",
     "note": "2026年6月上海CANN开发者Meetup观众现场，不是课堂素材。",
-    "duration_s": 6.0,
+    "duration_s": 8.767,
     "file": "clips/G03-01.mp4",
-    "bytes": 1532206,
+    "bytes": 2645770,
     "subtitle_cues": [
       {
         "id": "G03-01-01",
@@ -144,7 +145,8 @@
         "text": "今天，已经有开发者在社区里改进这些代码。",
         "display": "今天 已经有开发者在社区里改进这些代码"
       }
-    ]
+    ],
+    "visual_version": "V101"
   },
   {
     "id": "G03-02",
@@ -153,9 +155,9 @@
     "voice": "AI下一次的革新，也许就来自此刻正在教室里写算子的某个人。",
     "category": "真实课堂照片动态镜头",
     "note": "2026年10月福州大学CANN启航营照片；以缓慢镜头运动处理，不冒充视频实拍。",
-    "duration_s": 5.0,
+    "duration_s": 5.967,
     "file": "clips/G03-02.mp4",
-    "bytes": 1460115,
+    "bytes": 3322420,
     "subtitle_cues": [
       {
         "id": "G03-02-01",
@@ -167,7 +169,8 @@
         "text": "也许就来自此刻正在教室里写算子的某个人。",
         "display": "也许就来自此刻正在教室里写算子的某个人"
       }
-    ]
+    ],
+    "visual_version": "V101"
   },
   {
     "id": "G04-01",
@@ -176,10 +179,10 @@
     "voice": "CANN 是华为面向 AI 计算推出的异构计算架构，从教室里写下的一个算子，到用 PyTorch 等框架开发的模型，都可以借助这套基础软件在昇腾处理器上运行。",
     "category": "新版白红机制动效",
     "note": "框架、CANN基础软件与昇腾处理器的分层展开。",
-    "duration_s": 6.967,
+    "duration_s": 13.433,
     "file": "clips/G04-01.mp4",
-    "bytes": 1326539,
-    "visual_version": "V100",
+    "bytes": 1697570,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G04-01-01",
@@ -210,10 +213,10 @@
     "voice": "所谓算子，指的是模型里的加法、矩阵乘法等一项项具体运算。CANN 的算子库提供这些运算的实现。",
     "category": "新版白红机制动效",
     "note": "逐元素加法与二维矩阵乘法，使用明确的教学数值和运算结果。",
-    "duration_s": 6.967,
+    "duration_s": 9.6,
     "file": "clips/G05-01.mp4",
-    "bytes": 304350,
-    "visual_version": "V100",
+    "bytes": 376222,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G05-01-01",
@@ -239,10 +242,10 @@
     "voice": "图引擎根据运算之间的依赖关系，优化计算流程，运行时负责安排任务执行。",
     "category": "新版白红机制动效",
     "note": "有依赖关系的计算图逐步执行，并展示运行时任务队列。",
-    "duration_s": 6.967,
+    "duration_s": 7.633,
     "file": "clips/G05-02.mp4",
-    "bytes": 522273,
-    "visual_version": "V100",
+    "bytes": 519938,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G05-02-01",
@@ -268,10 +271,10 @@
     "voice": "需要多张卡共同计算时，通信库帮助它们传递数据。",
     "category": "新版白红机制动效",
     "note": "数据张量沿通信路径交换，区分计算卡与通信库的逻辑角色。",
-    "duration_s": 6.967,
+    "duration_s": 5.633,
     "file": "clips/G05-03.mp4",
-    "bytes": 1358641,
-    "visual_version": "V100",
+    "bytes": 775002,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G05-03-01",
@@ -292,10 +295,10 @@
     "voice": "一个模型跑得快不快，既取决于每一步计算，也取决于这些环节配合得怎么样。",
     "category": "新版白红机制动效",
     "note": "计算与通信调度的双行时间线；无性能测量。",
-    "duration_s": 6.967,
+    "duration_s": 6.733,
     "file": "clips/G06-01.mp4",
-    "bytes": 315316,
-    "visual_version": "V100",
+    "bytes": 358470,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G06-01-01",
@@ -321,10 +324,10 @@
     "voice": "灵衢是一种可扩展至数据中心规模的计算机总线，打破服务器的物理边界，让数据中心的通信、资源管理和功能调用，能够像在一台计算机上完成一样。",
     "category": "新版白红机制动效",
     "note": "大型服务器机柜阵列与总线贯通，明确通信、资源管理及功能调用；非实际拓扑。",
-    "duration_s": 6.967,
+    "duration_s": 12.733,
     "file": "clips/G06-02.mp4",
-    "bytes": 3466980,
-    "visual_version": "V100",
+    "bytes": 5222895,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G06-02-01",
@@ -355,9 +358,9 @@
     "voice": "华为提出的韬定律，则把“时间缩微”作为提升性能的新方向，从器件、电路、芯片到系统，逐层缩短计算和通信所需的时间。",
     "category": "官方技术图示动态镜头",
     "note": "使用韬定律官方Figure 1原图，保留图注；画面不显示τ，旁白只读韬定律。",
-    "duration_s": 6.0,
+    "duration_s": 11.467,
     "file": "clips/G06-03.mp4",
-    "bytes": 1373954,
+    "bytes": 943301,
     "subtitle_cues": [
       {
         "id": "G06-03-01",
@@ -379,7 +382,8 @@
         "text": "逐层缩短计算和通信所需的时间。",
         "display": "逐层缩短计算和通信所需的时间"
       }
-    ]
+    ],
+    "visual_version": "V101"
   },
   {
     "id": "G06-04",
@@ -388,10 +392,10 @@
     "voice": "对 CANN 开发者来说，参与这样的系统工程，可以从一个算子开始，也可以从多张卡之间的一次数据传递入手。",
     "category": "新版白红机制动效",
     "note": "同一画面呈现算子实现、跨卡传递两个参与入口。",
-    "duration_s": 6.967,
+    "duration_s": 10.1,
     "file": "clips/G06-04.mp4",
-    "bytes": 450868,
-    "visual_version": "V100",
+    "bytes": 672516,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G06-04-01",
@@ -420,11 +424,11 @@
     "group": "G07",
     "title": "从CANN开源社区进入真实CANNLab平台",
     "voice": "CANN 不仅是一套基础软件，围绕它也形成了一个面向开发者的开源社区。2026 年 2 月，社区的云端开发平台 CANNLab 正式开放。",
-    "category": "真实平台录屏",
-    "note": "先展示开源社区入口，再展示CANNLab真实平台；两段分别取自不同原始录屏。",
-    "duration_s": 8.5,
+    "category": "真实录屏／固定阅读",
+    "note": "删除旧弹窗和持续前推；社区与CANNLab按旁白切换。",
+    "duration_s": 12.733,
     "file": "clips/G07-01.mp4",
-    "bytes": 2632622,
+    "bytes": 2075134,
     "subtitle_cues": [
       {
         "id": "G07-01-01",
@@ -446,19 +450,20 @@
         "text": "社区的云端开发平台 CANNLab 正式开放。",
         "display": "社区的云端开发平台 CANNLab 正式开放"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G07-02",
     "group": "G07",
     "title": "Ascend C代码中的Sigmoid算子成为画面主角",
     "voice": "学生可以直接使用昇腾算力，用 Ascend C 写下第一行代码，动手实现一个具体的算子，例如 Sigmoid。",
-    "category": "真实素材＋新版机制动效",
-    "note": "保留原Ascend C课程录屏，随后演示Sigmoid函数与数值映射。",
-    "duration_s": 9.967,
+    "category": "真实素材＋机制动效",
+    "note": "固定代码编辑器取景，随后保留已有Sigmoid机制动画；不把代码录屏继续推近。",
+    "duration_s": 9.433,
     "file": "clips/G07-02.mp4",
-    "bytes": 2325046,
-    "visual_version": "V100",
+    "bytes": 1857974,
+    "visual_version": "V104",
     "subtitle_cues": [
       {
         "id": "G07-02-01",
@@ -484,10 +489,10 @@
     "voice": "给定同一组输入，自己的实现能不能得到与参考实现一致的结果？",
     "category": "新版白红机制动效",
     "note": "相同输入分流至自己的实现和参考实现，比较两个输出；不预设通过。",
-    "duration_s": 6.967,
+    "duration_s": 6.533,
     "file": "clips/G07-03.mp4",
-    "bytes": 354273,
-    "visual_version": "V100",
+    "bytes": 403040,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G07-03-01",
@@ -513,10 +518,10 @@
     "voice": "算对了，还能不能算得更快？接下来，就可以尝试优化实现。",
     "category": "新版白红机制动效",
     "note": "同一输入对照当前实现和待优化实现，提出性能问题而不虚构实验数据。",
-    "duration_s": 6.967,
+    "duration_s": 6.667,
     "file": "clips/G07-04.mp4",
-    "bytes": 349407,
-    "visual_version": "V100",
+    "bytes": 418657,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G07-04-01",
@@ -537,10 +542,10 @@
     "voice": "CANN 为开发者提供了丰富的实战场域，贯通“学—练—赛—证—聘”的培养路径。",
     "category": "新版白红机制动效",
     "note": "学、练、赛、证、聘路径依次展开，概念化视觉表达。",
-    "duration_s": 6.967,
+    "duration_s": 8.6,
     "file": "clips/G08-01.mp4",
-    "bytes": 489492,
-    "visual_version": "V100",
+    "bytes": 663818,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G08-01-01",
@@ -559,11 +564,11 @@
     "group": "G08",
     "title": "启航营课堂与CANNJudge在线评测构成学习现场",
     "voice": "启航营和高校俱乐部承接课程与交流，CANNJudge 为算子练习提供在线评测。",
-    "category": "真实课堂照片＋平台录屏",
-    "note": "前段为福州大学CANN启航营导师辅导照片，后段为CANNJudge真实界面录屏。",
-    "duration_s": 6.5,
+    "category": "真实录屏／固定阅读",
+    "note": "保留课堂素材；替换评测页为无弹窗、固定可读的原始窗口。",
+    "duration_s": 7.867,
     "file": "clips/G08-02.mp4",
-    "bytes": 1925662,
+    "bytes": 3535146,
     "subtitle_cues": [
       {
         "id": "G08-02-01",
@@ -575,7 +580,8 @@
         "text": "CANNJudge 为算子练习提供在线评测。",
         "display": "CANNJudge 为算子练习提供在线评测"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G08-03",
@@ -584,10 +590,10 @@
     "voice": "开发者可以带着自己的实现参加挑战赛，也可以在实训基地参与更完整的工程任务。",
     "category": "新版白红机制动效",
     "note": "代码实现、性能验证与工程任务的流程示意；非真实赛事现场。",
-    "duration_s": 6.967,
+    "duration_s": 8.0,
     "file": "clips/G08-03.mp4",
-    "bytes": 476310,
-    "visual_version": "V100",
+    "bytes": 629284,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G08-03-01",
@@ -608,10 +614,10 @@
     "voice": "让真实模型成为下一道练习。",
     "category": "新版白红机制动效",
     "note": "输入token与模型分层计算之间的转换示意。",
-    "duration_s": 6.967,
+    "duration_s": 3.7,
     "file": "clips/G09-01.mp4",
-    "bytes": 280309,
-    "visual_version": "V100",
+    "bytes": 169517,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-01-01",
@@ -625,11 +631,11 @@
     "group": "G09",
     "title": "真实Kimi K3公开样例呈现950PR/950DT与MegaKDA支持关系",
     "voice": "2026 年 10 月，Kimi K3 在昇腾 950PR、950DT 系列上的推理新增了对 MegaKDA 融合算子的支持。",
-    "category": "真实Kimi K3公开样例录屏",
-    "note": "真实公开样例/配置页面；不将仓库录屏说成模型运行录像。",
-    "duration_s": 8.0,
+    "category": "真实录屏／固定阅读",
+    "note": "移除弹窗；由README标题到硬件要求和样例配置，保留真实滚动。原录屏未单独核到MegaKDA关键词特写，后续G09-06保留已有配置解释。",
+    "duration_s": 11.233,
     "file": "clips/G09-02.mp4",
-    "bytes": 2551579,
+    "bytes": 4612671,
     "subtitle_cues": [
       {
         "id": "G09-02-01",
@@ -646,7 +652,8 @@
         "text": "新增了对 MegaKDA 融合算子的支持。",
         "display": "新增了对 MegaKDA 融合算子的支持"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G09-03",
@@ -655,10 +662,10 @@
     "voice": "模型推理会连续执行许多计算步骤。",
     "category": "新版白红机制动效",
     "note": "用持续变化的张量和计算区域展示连续计算步骤。",
-    "duration_s": 6.967,
+    "duration_s": 4.033,
     "file": "clips/G09-03.mp4",
-    "bytes": 735257,
-    "visual_version": "V100",
+    "bytes": 530912,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-03-01",
@@ -674,10 +681,10 @@
     "voice": "如果这些步骤分别由多个算子完成，中间张量就可能需要在算子之间反复读写，并带来额外调度开销。",
     "category": "新版白红机制动效",
     "note": "连续演示的第一阶段：同一中间张量在多个算子和内存之间往返。",
-    "duration_s": 6.967,
+    "duration_s": 9.3,
     "file": "clips/G09-04.mp4",
-    "bytes": 2557832,
-    "visual_version": "V100",
+    "bytes": 2479316,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-04-01",
@@ -703,10 +710,10 @@
     "voice": "算子融合，就是把适合衔接的计算放进同一个融合算子中执行，从而减少这部分中间数据搬运和调度开销。",
     "category": "新版白红机制动效",
     "note": "连续演示的第二阶段：同一视觉空间内融合执行，减少适用的中间张量搬运。",
-    "duration_s": 6.967,
+    "duration_s": 9.7,
     "file": "clips/G09-05.mp4",
-    "bytes": 2571203,
-    "visual_version": "V100",
+    "bytes": 2692185,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-05-01",
@@ -732,10 +739,10 @@
     "voice": "这份 Kimi K3 样例的默认配置中，Prefill（输入处理阶段）使用 FlashKDA 融合算子；Decode（逐 token 生成阶段）默认启用 MegaKDA，并结合 ReplaySSM 管理推测解码中的状态回放。",
     "category": "新版白红机制动效",
     "note": "明确Prefill/FlashKDA、Decode/MegaKDA、ReplaySSM之间的配置关系。",
-    "duration_s": 6.967,
+    "duration_s": 18.167,
     "file": "clips/G09-06.mp4",
-    "bytes": 361071,
-    "visual_version": "V100",
+    "bytes": 891066,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-06-01",
@@ -776,10 +783,10 @@
     "voice": "有了这份公开样例，开发者就能在真实模型里验证一个问题：找到一处融合算子，对照它替代的几步计算，看看哪些中间结果原本要反复读写，融合后又省去了哪些搬运。",
     "category": "新版白红机制动效",
     "note": "融合前后路径对照，保留中间数据移动的技术含义；无虚构性能。",
-    "duration_s": 6.967,
+    "duration_s": 15.533,
     "file": "clips/G09-07.mp4",
-    "bytes": 495970,
-    "visual_version": "V100",
+    "bytes": 836120,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G09-07-01",
@@ -813,11 +820,11 @@
     "group": "G10",
     "title": "开发者发现一个具体问题，复现成为贡献的起点",
     "voice": "从“我能复现”到“我能贡献”，就从开发者发现的一个具体问题开始。",
-    "category": "真实Issue复现记录",
-    "note": "真实Recipes Issue #622复现记录；不暗示它与后续PyPTO PR为同一事件。",
-    "duration_s": 6.0,
+    "category": "真实录屏／固定阅读",
+    "note": "定焦阅读实际Issue，允许真实短距离滚动，不再推近。",
+    "duration_s": 5.533,
     "file": "clips/G10-01.mp4",
-    "bytes": 1913953,
+    "bytes": 1297183,
     "subtitle_cues": [
       {
         "id": "G10-01-01",
@@ -829,7 +836,8 @@
         "text": "就从开发者发现的一个具体问题开始。",
         "display": "就从开发者发现的一个具体问题开始"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G10-02",
@@ -838,10 +846,10 @@
     "voice": "你可以在仓库里提交问题报告，也就是 Issue，写清使用环境、操作步骤和出现的现象；找到解决办法后，再提交代码修改，发起合入请求。",
     "category": "新版白红机制动效",
     "note": "Issue信息逐步形成、代码修改和PR的视觉流程。",
-    "duration_s": 6.967,
+    "duration_s": 12.933,
     "file": "clips/G10-02.mp4",
-    "bytes": 309291,
-    "visual_version": "V100",
+    "bytes": 471178,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G10-02-01",
@@ -872,10 +880,10 @@
     "voice": "维护者通过讨论、测试和评审，判断这份修改是否适合进入项目。",
     "category": "新版白红机制动效",
     "note": "讨论、测试与评审逐项展开；不虚构具体PR的测试结果。",
-    "duration_s": 6.967,
+    "duration_s": 7.3,
     "file": "clips/G10-03.mp4",
-    "bytes": 389050,
-    "visual_version": "V100",
+    "bytes": 478456,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G10-03-01",
@@ -894,11 +902,11 @@
     "group": "G11",
     "title": "PyPTO公开基准记录同一测试图上的SplitReshape优化",
     "voice": "PyPTO 算子开发项目的一份公开编译测试，记录了这样一次改进。在同一张包含 341,010 个算子的测试图上，开发者优化了名为 SplitReshape 的编译 Pass，使它的平均耗时从二百零五点四三秒降到一点三八秒。",
-    "category": "真实PyPTO性能证据",
-    "note": "公开PR性能表；保留同一341,010算子测试图与原始条件。",
-    "duration_s": 7.0,
+    "category": "真实测试证据＋数字动效",
+    "note": "保留同一341,010算子的原始测试图及SplitReshape 205.43秒至1.38秒证据。",
+    "duration_s": 19.133,
     "file": "clips/G11-01.mp4",
-    "bytes": 2005829,
+    "bytes": 991667,
     "subtitle_cues": [
       {
         "id": "G11-01-01",
@@ -930,18 +938,19 @@
         "text": "降到一点三八秒。",
         "display": "降到一点三八秒"
       }
-    ]
+    ],
+    "visual_version": "V101"
   },
   {
     "id": "G11-02",
     "group": "G11",
     "title": "真实代码差异说明SplitReshape改动发生在哪里",
     "voice": "代码改了哪里、测试结果怎样、怎样完成评审和合入，都能沿着公开记录查看。",
-    "category": "真实代码差异录屏",
-    "note": "PyPTO PR #3931代码差异记录，不声称本地重新执行。",
-    "duration_s": 7.0,
+    "category": "真实录屏／固定阅读",
+    "note": "真实代码diff与公开评审分别定焦，按旁白切换，不用持续推近代码。",
+    "duration_s": 7.233,
     "file": "clips/G11-02.mp4",
-    "bytes": 2035565,
+    "bytes": 1181598,
     "subtitle_cues": [
       {
         "id": "G11-02-01",
@@ -958,18 +967,19 @@
         "text": "都能沿着公开记录查看。",
         "display": "都能沿着公开记录查看"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G11-03",
     "group": "G11",
     "title": "局部改进通过公开评审合入，成为可复用成果",
     "voice": "一次局部改进，就这样进入公共代码，成为其他开发者可以继续使用的成果。",
-    "category": "真实PR评审合入记录",
-    "note": "PyPTO PR #3931公开评审与合入记录。",
-    "duration_s": 6.0,
+    "category": "真实录屏／固定阅读",
+    "note": "按真实评审→合入阅读路径下滑并停留；固定裁切实际状态所在区域，不重复前一镜审批时间窗口。",
+    "duration_s": 7.133,
     "file": "clips/G11-03.mp4",
-    "bytes": 1888545,
+    "bytes": 1281285,
     "subtitle_cues": [
       {
         "id": "G11-03-01",
@@ -981,18 +991,19 @@
         "text": "成为其他开发者可以继续使用的成果。",
         "display": "成为其他开发者可以继续使用的成果"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G12-01",
     "group": "G12",
     "title": "Recipes与ops-transformer围绕不同方向持续协作",
     "voice": "除了单次修改，社区也有围绕同一方向持续开展的协作。Recipes 工作组完善模型实践样例，ops-transformer 工作组共建 Transformer 模型相关的算子。",
-    "category": "真实工作组录屏",
-    "note": "分别展示Recipes与ops-transformer工作组页面，不重复同一来源。",
-    "duration_s": 8.0,
+    "category": "真实录屏／固定阅读",
+    "note": "删除旧录屏两次弹窗；两个工作组使用各自真实页面，不重复网页通用推近。",
+    "duration_s": 13.533,
     "file": "clips/G12-01.mp4",
-    "bytes": 2550843,
+    "bytes": 5775501,
     "subtitle_cues": [
       {
         "id": "G12-01-01",
@@ -1019,18 +1030,19 @@
         "text": "共建 Transformer 模型相关的算子。",
         "display": "共建 Transformer 模型相关的算子"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G12-02",
     "group": "G12",
     "title": "开发者从议题和公开讨论中找到可参与任务",
     "voice": "开发者可以先阅读已有议题、参与公开讨论，再认领与自己经验相符的任务。",
-    "category": "真实公开议题/路线图录屏",
-    "note": "ops-transformer公开议题与路线图入口，不暗示未发生的协作结果。",
-    "duration_s": 6.0,
+    "category": "真实录屏／固定阅读",
+    "note": "真实议题页面上下文与短下滑，强调阅读和任务定位。",
+    "duration_s": 7.167,
     "file": "clips/G12-02.mp4",
-    "bytes": 1914244,
+    "bytes": 1806262,
     "subtitle_cues": [
       {
         "id": "G12-02-01",
@@ -1042,18 +1054,19 @@
         "text": "再认领与自己经验相符的任务。",
         "display": "再认领与自己经验相符的任务"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G13-01",
     "group": "G13",
     "title": "行业问题通过SIG组织进入CANN开发者社区",
     "voice": "当技术能力进入真实产业问题，谁来把行业需求带给开发者？在 CANN 社区，行业专家和开发者围绕共同的问题组成特别兴趣小组，简称 SIG。",
-    "category": "真实官方SIG目录证据",
-    "note": "CANN官方智能交通SIG目录/README录屏，不展示未经核实的SIG总数。",
-    "duration_s": 7.0,
+    "category": "真实素材＋机制动效",
+    "note": "前段真实交流场景承担问题引入，后段SIG真实页面固定画幅并按源自然滚动。",
+    "duration_s": 14.567,
     "file": "clips/G13-01.mp4",
-    "bytes": 2113796,
+    "bytes": 7575713,
     "subtitle_cues": [
       {
         "id": "G13-01-01",
@@ -1080,19 +1093,20 @@
         "text": "组成特别兴趣小组，简称 SIG。",
         "display": "组成特别兴趣小组 简称 SIG"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G13-02",
     "group": "G13",
     "title": "五个行业领域围绕同一个社区节点展开",
     "voice": "CANN 社区已经建立面向智能交通系统、电力工程、具身智能、材料化工和油气工程等领域的 SIG。",
-    "category": "新版白红机制动效",
-    "note": "五类行业方向的大幅独立概念镜头，避免虚构具体客户部署。",
-    "duration_s": 6.967,
+    "category": "行业实拍＋汇聚动效",
+    "note": "五类通用行业场景依次出现，最后汇入同一社区主线；不代表CANN实际部署。",
+    "duration_s": 9.6,
     "file": "clips/G13-02.mp4",
-    "bytes": 757958,
-    "visual_version": "V100",
+    "bytes": 4937552,
+    "visual_version": "V103",
     "subtitle_cues": [
       {
         "id": "G13-02-01",
@@ -1116,12 +1130,12 @@
     "group": "G13",
     "title": "行业专家把现场问题转化为算子、工具和应用样例",
     "voice": "行业专家把现场的问题带进来，和开发者一起把需求转化为算子、工具和应用样例。",
-    "category": "新版白红机制动效",
-    "note": "行业需求、专家和开发者、可复用工具的转化路径。",
-    "duration_s": 6.967,
+    "category": "真实交流场景＋机制动效",
+    "note": "真实展陈交流接需求转化动画；不将展会参加者称作SIG成员。",
+    "duration_s": 8.2,
     "file": "clips/G13-03.mp4",
-    "bytes": 248194,
-    "visual_version": "V100",
+    "bytes": 1650865,
+    "visual_version": "V103",
     "subtitle_cues": [
       {
         "id": "G13-03-01",
@@ -1140,11 +1154,11 @@
     "group": "G14",
     "title": "智慧交通从一张高速事故工单开始",
     "voice": "拿智慧交通来说。一张高速事故工单，记录了现场发生的事。",
-    "category": "真实TRIP项目文档录屏",
-    "note": "TRIP公开项目文档/教程，不代表本地执行了真实交通模型。",
-    "duration_s": 6.0,
+    "category": "真实录屏／固定阅读",
+    "note": "展示工单教程实际内容，定焦并保留短滚动；不虚构业务系统操作。",
+    "duration_s": 6.333,
     "file": "clips/G14-01.mp4",
-    "bytes": 1945374,
+    "bytes": 1876001,
     "subtitle_cues": [
       {
         "id": "G14-01-01",
@@ -1156,7 +1170,8 @@
         "text": "一张高速事故工单，记录了现场发生的事。",
         "display": "一张高速事故工单 记录了现场发生的事"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G14-02",
@@ -1165,9 +1180,9 @@
     "voice": "智能交通 SIG 开源的 TRIP 项目，能从工单里提取事故位置和车道占用情况，给出风险等级和判断依据，再按部门列出处置建议。",
     "category": "新版白红机制动效",
     "note": "模拟道路图和事故位置定位，依次揭示工单信息、风险依据、处置建议；非真实事故。",
-    "duration_s": 6.5,
+    "duration_s": 12.833,
     "file": "clips/G14-02.mp4",
-    "bytes": 677263,
+    "bytes": 960192,
     "subtitle_cues": [
       {
         "id": "G14-02-01",
@@ -1190,18 +1205,18 @@
         "display": "再按部门列出处置建议"
       }
     ],
-    "visual_version": "V100"
+    "visual_version": "V101"
   },
   {
     "id": "G15-01",
     "group": "G15",
     "title": "ASC-COMM与DeepEP分别进入多卡通信链路",
     "voice": "一个团队解决的技术问题，怎样成为更多团队用得上的成果？当我们再回看超节点，为了让分布在多张卡上的模型高效交换数据，昇腾提供了 ASC-COMM 通信编程库，DeepSeek 团队开发了 DeepEP 通信库。",
-    "category": "真实通信库资料录屏",
-    "note": "前段为ASC-COMM官方资料，后段为DeepEP公开部署文档，来源分别标注。",
-    "duration_s": 8.0,
+    "category": "真实素材＋机制动效",
+    "note": "避免18秒全程网页推近；协作记录→多卡机制→两个真实库页面，跟随旁白。",
+    "duration_s": 17.967,
     "file": "clips/G15-01.mp4",
-    "bytes": 2482255,
+    "bytes": 5353722,
     "subtitle_cues": [
       {
         "id": "G15-01-01",
@@ -1233,19 +1248,20 @@
         "text": "DeepSeek 团队开发了 DeepEP 通信库。",
         "display": "DeepSeek 团队开发了 DeepEP 通信库"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G15-02",
     "group": "G15",
     "title": "DeepEP把数据分发到多卡并汇总结果，性能数字绑定测试条件",
-    "voice": "DeepEP 让多张卡之间的数据分发和结果汇总更高效，在这次超节点测试中，两项操作的实测通信带宽都接近了硬件上限。",
-    "category": "真实素材＋新版机制动效",
-    "note": "Dispatch与Combine的数据分发汇总演示，保留原公开EP8性能证据，不外推EP128。",
-    "duration_s": 8.967,
+    "voice": "DeepEP 让多张卡之间的数据分发和结果汇总更高效，在 EP 规模不超过 32 的测试中，持续分发带宽约为物理有效载荷带宽上限的 90% 至 95%。",
+    "category": "通信机制＋原始性能证据",
+    "note": "数据分发和汇总示意；持续分发带宽90%至95%的表述仅限EP规模不超过32的原测试条件，不外推汇总。",
+    "duration_s": 15.1,
     "file": "clips/G15-02.mp4",
-    "bytes": 4066595,
-    "visual_version": "V100",
+    "bytes": 2087904,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G15-02-01",
@@ -1259,13 +1275,13 @@
       },
       {
         "id": "G15-02-03",
-        "text": "在这次超节点测试中，",
-        "display": "在这次超节点测试中"
+        "text": "在 EP 规模不超过 32 的测试中，",
+        "display": "在 EP 规模不超过 32 的测试中"
       },
       {
         "id": "G15-02-04",
-        "text": "两项操作的实测通信带宽都接近了硬件上限。",
-        "display": "两项操作的实测通信带宽都接近了硬件上限"
+        "text": "持续分发带宽约为物理有效载荷带宽上限的 90% 至 95%。",
+        "display": "持续分发带宽约为物理有效载荷带宽上限的 90% 至 95%"
       }
     ]
   },
@@ -1274,11 +1290,11 @@
     "group": "G15",
     "title": "从超节点到单卡都能找到公开部署指南",
     "voice": "如今，从超节点到单卡，开发者都可以在 CANN 社区找到公开的部署指南。",
-    "category": "真实部署指南录屏",
-    "note": "DeepEP公开安装与部署指南，不重复性能表画面。",
-    "duration_s": 6.0,
+    "category": "真实录屏／固定阅读",
+    "note": "按阅读顺序从部署要求跳到安装步骤，真实内容切换并停留，不用镜头前推，也不伪造浏览操作。",
+    "duration_s": 8.067,
     "file": "clips/G15-03.mp4",
-    "bytes": 1908361,
+    "bytes": 1349969,
     "subtitle_cues": [
       {
         "id": "G15-03-01",
@@ -1290,18 +1306,19 @@
         "text": "开发者都可以在 CANN 社区找到公开的部署指南。",
         "display": "开发者都可以在 CANN 社区找到公开的部署指南"
       }
-    ]
+    ],
+    "visual_version": "V104"
   },
   {
     "id": "G16-01",
     "group": "G16",
     "title": "鸿蒙设备上的QQ音乐人声与伴奏分离，BandNorm对应公开算子实践",
     "voice": "从超节点到手中的鸿蒙设备，CANN 的算子也用在了 QQ 音乐的人声与伴奏分离中。这项实践里的 BandNorm 算子，已经在社区开源。",
-    "category": "真实素材＋新版机制动效",
-    "note": "合成波形演示人声与伴奏分离，并保留真实BandNorm公开资料；非QQ音乐实际UI。",
-    "duration_s": 9.6,
+    "category": "真实素材＋机制动效",
+    "note": "保留既有波形机制，后接可读应用文档，去掉录屏推近。",
+    "duration_s": 12.333,
     "file": "clips/G16-01.mp4",
-    "bytes": 5049021,
+    "bytes": 3117005,
     "subtitle_cues": [
       {
         "id": "G16-01-01",
@@ -1329,7 +1346,7 @@
         "display": "已经在社区开源"
       }
     ],
-    "visual_version": "V100"
+    "visual_version": "V104"
   },
   {
     "id": "G17-01",
@@ -1338,10 +1355,10 @@
     "voice": "从高速公路上的事故研判，到超节点间的数据传输，再到手机里的一首歌，越来越多行业的问题，正在 CANN 汇聚成开放的实践。",
     "category": "新版白红机制动效",
     "note": "交通、通信、音频三类实践向CANN汇聚，回应前文案例。",
-    "duration_s": 6.967,
+    "duration_s": 11.3,
     "file": "clips/G17-01.mp4",
-    "bytes": 1652109,
-    "visual_version": "V100",
+    "bytes": 1766808,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G17-01-01",
@@ -1375,11 +1392,11 @@
     "group": "G17",
     "title": "问题最终落到下一位开发者身上",
     "voice": "当这些成果成为下一批开发者的起点，下一次 AI 的革新，又会从谁的手中开始？",
-    "category": "开发者社区影像",
-    "note": "使用前已选定的开发者社区蒙太奇，不将其标注为具体课堂或挑战赛。",
+    "category": "真实活动影像＋课堂照片",
+    "note": "天津启航营讲者与福州大学学员合照；照片明确为活动照片。",
     "duration_s": 7.2,
     "file": "clips/G17-02.mp4",
-    "bytes": 881035,
+    "bytes": 5151752,
     "subtitle_cues": [
       {
         "id": "G17-02-01",
@@ -1391,19 +1408,20 @@
         "text": "下一次 AI 的革新，又会从谁的手中开始？",
         "display": "下一次 AI 的革新 又会从谁的手中开始"
       }
-    ]
+    ],
+    "visual_version": "V101"
   },
   {
     "id": "G17-03",
     "group": "G17",
     "title": "国产算力的价值落到真实行业问题和应用空间",
     "voice": "国产算力的价值，最终要在千行百业中实现。",
-    "category": "新版白红机制动效",
-    "note": "五类产业场景聚合为视觉墙，与开场形成不同景别的呼应。",
-    "duration_s": 6.967,
+    "category": "真实展陈／混剪",
+    "note": "以不同的真实展会景别回扣开场，避免再次用五行业图标墙或重用SIG原素材。",
+    "duration_s": 4.667,
     "file": "clips/G17-03.mp4",
-    "bytes": 3476289,
-    "visual_version": "V100",
+    "bytes": 1789305,
+    "visual_version": "V103",
     "subtitle_cues": [
       {
         "id": "G17-03-01",
@@ -1424,10 +1442,10 @@
     "voice": "CANN 开放从算子到模型部署的技术链条，从开源生态到整个开发者社群共建，让一个团队的突破，成为更多行业可以复用的成果。",
     "category": "新版白红机制动效",
     "note": "从算子实现、框架、运行时到模型部署的开放软件链路。",
-    "duration_s": 6.967,
+    "duration_s": 10.933,
     "file": "clips/G17-04.mp4",
-    "bytes": 1641532,
-    "visual_version": "V100",
+    "bytes": 1844608,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G17-04-01",
@@ -1453,10 +1471,10 @@
     "voice": "当越来越多行业都能参与建设这套算力底座，国产算力的下一步，也将由千行百业共同推动。下一代 AI 开发者，或许就从 CANN 开源社区走出来。",
     "category": "新版白红机制动效",
     "note": "高校、开发者、行业专家和工作组的协作汇聚。",
-    "duration_s": 6.967,
+    "duration_s": 13.167,
     "file": "clips/G17-05.mp4",
-    "bytes": 2097594,
-    "visual_version": "V100",
+    "bytes": 2302663,
+    "visual_version": "V101",
     "subtitle_cues": [
       {
         "id": "G17-05-01",
@@ -1487,15 +1505,16 @@
     "voice": "CANN 赋能千行百业。",
     "category": "CANN品牌片尾",
     "note": "使用原始CANN标识；不擅自标注官方出品或官方发布。",
-    "duration_s": 5.0,
+    "duration_s": 2.967,
     "file": "clips/G17-06.mp4",
-    "bytes": 216720,
+    "bytes": 205803,
     "subtitle_cues": [
       {
         "id": "G17-06-01",
         "text": "CANN 赋能千行百业。",
         "display": "CANN 赋能千行百业"
       }
-    ]
+    ],
+    "visual_version": "V101"
   }
 ]
